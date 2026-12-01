@@ -1,0 +1,15 @@
+case_id,activity,timestamp,department,priority
+INC-2001,Apertura Ticket,2026-10-01 09:00:00,Soporte,Baja
+INC-2001,Asignación L1,2026-10-01 09:15:00,Soporte,Baja
+INC-2001,Resolución,2026-10-01 10:30:00,Soporte,Baja
+INC-2002,Apertura Ticket,2026-10-01 09:10:00,Infraestructura,Alta
+INC-2002,Asignación L1,2026-10-01 09:20:00,Infraestructura,Alta
+INC-2002,Escalado L2,2026-10-04 11:00:00,Infraestructura,Alta
+INC-2002,Resolución,2026-10-04 14:00:00,Infraestructura,Alta
+INC-2003,Apertura Ticket,2026-10-01 09:30:00,Soporte,Media
+INC-2003,Asignación L1,2026-10-01 09:45:00,Soporte,Media
+INC-2003,Resolución,2026-10-01 12:00:00,Soporte,Media
+INC-2004,Apertura Ticket,2026-10-01 10:00:00,Sistemas,Alta
+INC-2004,Asignación L1,2026-10-01 10:15:00,Sistemas,Alta
+INC-2004,Escalado L2,2026-10-05 09:30:00,Sistemas,Alta
+INC-2004,Resolución,2026-10-05 11:45:00,Sistemas,Alta

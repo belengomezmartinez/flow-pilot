@@ -1,0 +1,17 @@
+case_id,activity,timestamp,department,amount
+INV-1001,Recepción,2026-10-01 08:00:00,Finanzas,450.00
+INV-1001,Validación,2026-10-01 08:30:00,Finanzas,450.00
+INV-1001,Aprobación,2026-10-01 09:15:00,Finanzas,450.00
+INV-1001,Pago,2026-10-01 11:00:00,Finanzas,450.00
+INV-1002,Recepción,2026-10-01 08:10:00,Compras,2500.00
+INV-1002,Validación,2026-10-01 09:00:00,Compras,2500.00
+INV-1002,Aprobación,2026-10-04 16:30:00,Compras,2500.00
+INV-1002,Pago,2026-10-04 18:00:00,Compras,2500.00
+INV-1003,Recepción,2026-10-01 09:00:00,Operaciones,320.00
+INV-1003,Validación,2026-10-01 09:45:00,Operaciones,320.00
+INV-1003,Aprobación,2026-10-01 10:30:00,Operaciones,320.00
+INV-1003,Pago,2026-10-01 12:15:00,Operaciones,320.00
+INV-1004,Recepción,2026-10-01 09:30:00,TI,1800.00
+INV-1004,Validación,2026-10-01 11:00:00,TI,1800.00
+INV-1004,Aprobación,2026-10-05 14:00:00,TI,1800.00
+INV-1004,Pago,2026-10-05 16:30:00,TI,1800.00

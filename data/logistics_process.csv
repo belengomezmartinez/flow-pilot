@@ -1,0 +1,17 @@
+case_id,activity,timestamp,department,amount
+ORD-4001,Pedido Recibido,2026-10-10 08:00:00,Almacén,120.00
+ORD-4001,Validación Stock,2026-10-10 08:20:00,Almacén,120.00
+ORD-4001,Empaquetado,2026-10-10 09:30:00,Almacén,120.00
+ORD-4001,Despacho Courier,2026-10-10 14:00:00,Logística,120.00
+ORD-4002,Pedido Recibido,2026-10-10 08:15:00,Almacén,850.00
+ORD-4002,Validación Stock,2026-10-10 08:45:00,Almacén,850.00
+ORD-4002,Empaquetado,2026-10-10 11:00:00,Almacén,850.00
+ORD-4002,Despacho Courier,2026-10-13 16:00:00,Logística,850.00
+ORD-4003,Pedido Recibido,2026-10-10 09:00:00,Almacén,210.00
+ORD-4003,Validación Stock,2026-10-10 09:15:00,Almacén,210.00
+ORD-4003,Empaquetado,2026-10-10 10:45:00,Almacén,210.00
+ORD-4003,Despacho Courier,2026-10-10 15:30:00,Logística,210.00
+ORD-4004,Pedido Recibido,2026-10-10 09:30:00,Almacén,1200.00
+ORD-4004,Validación Stock,2026-10-10 10:00:00,Almacén,1200.00
+ORD-4004,Empaquetado,2026-10-10 12:00:00,Almacén,1200.00
+ORD-4004,Despacho Courier,2026-10-14 10:15:00,Logística,1200.00

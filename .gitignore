@@ -1,0 +1,21 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Base de datos local y variables de entorno
+*.db
+*.sqlite3
+.env
+
+# Archivos ocultos de macOS
+.DS_Store
+
+# Archivos generados en pruebas
+*.pdf
+export-workflow*.json

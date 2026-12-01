@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FlowPilot — AI Process Intelligence</title>
+<script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+/* CSS estilo SaaS Minimalista/Editorial */
+:root{
+  --bg:#f7f7f5;
+  --ink:#14181f;
+  --muted:#5b6471;
+  --line:#dcdfe3;
+  --soft:#b9bfc7;
+  --alert:#e5391f;
+  --alert-bg:#fdece8;
+  --sans:"Helvetica Neue",Helvetica,"Segoe UI",Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+button{font-family:inherit}
+.page{max-width:780px;margin:0 auto;padding:28px 24px 110px}
+
+/* ---------- Barra superior ---------- */
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;padding-bottom:18px;border-bottom:1px solid var(--line);font-size:15px}
+.brand{font-weight:800;font-size:20px;letter-spacing:-.02em;margin-right:auto}
+.file{color:var(--muted)}
+.file b{color:var(--ink);font-weight:600}
+.link{background:none;border:0;border-bottom:1px solid var(--muted);padding:0;font-size:14px;color:var(--muted);cursor:pointer;margin-left:8px;text-decoration:none}
+select,input[type=number]{font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--soft);border-radius:6px;padding:7px 10px}
+
+/* ---------- Respuesta principal ---------- */
+.answer{padding:64px 0 8px}
+.answer h1{font-size:clamp(36px,6vw,56px);font-weight:800;letter-spacing:-.035em;line-height:1.05;max-width:14ch}
+.answer .lead{font-size:20px;margin-top:20px;max-width:34ch;line-height:1.4}
+.answer .meta{font-size:14px;color:var(--muted);margin-top:18px}
+
+/* ---------- Bloques ---------- */
+section{margin-top:76px}
+h2{font-size:26px;font-weight:700;letter-spacing:-.02em;line-height:1.2;margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:26px;max-width:52ch}
+
+/* Pasos del proceso */
+.steps{list-style:none;display:flex;margin-bottom:30px}
+.steps li{flex:1;text-align:center;font-size:15px;padding:10px 6px;border:1px solid var(--soft);margin-left:-1px;background:#fff;color:var(--muted)}
+.steps li:first-child{margin-left:0;border-radius:6px 0 0 6px}
+.steps li:last-child{border-radius:0 6px 6px 0}
+.steps li.problem{background:var(--alert);border-color:var(--alert);color:#fff;font-weight:700;position:relative;z-index:1}
+
+/* Barras */
+.rows{list-style:none}
+.rows li{display:grid;grid-template-columns:140px 1fr;gap:6px 18px;align-items:center;padding:11px 0}
+.rows .name{font-size:16px}
+.rows .track{display:flex;align-items:center;gap:12px}
+.rows .fill{height:30px;background:var(--soft);border-radius:0 4px 4px 0;flex:none}
+.rows .val{font-weight:700;font-size:18px;white-space:nowrap}
+.rows .problem .fill{background:var(--alert)}
+.rows .problem .val,.rows .problem .name{color:var(--alert);font-weight:700}
+.takeaway{margin-top:18px;padding-left:16px;border-left:4px solid var(--alert);font-size:18px;max-width:46ch}
+
+/* Recomendación */
+.reco{background:#fff;border:1px solid var(--line);border-radius:10px;padding:30px 30px 26px}
+.reco .do{font-size:28px;font-weight:800;letter-spacing:-.025em;line-height:1.15;max-width:22ch}
+.reco .why{margin-top:14px;color:var(--muted);max-width:50ch}
+.reco .tools{margin-top:18px;font-size:14px;color:var(--muted)}
+
+/* Simulador */
+.sim{display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:48px;align-items:start}
+.ctl{margin-bottom:24px}
+.ctl .row{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+.ctl label{font-size:15px;color:var(--muted)}
+.ctl output{font-weight:800;font-size:26px;letter-spacing:-.02em}
+input[type=range]{width:100%;accent-color:var(--ink)}
+.btn{display:inline-block;font-weight:700;font-size:16px;padding:13px 24px;border-radius:6px;border:2px solid var(--ink);background:var(--ink);color:#fff;cursor:pointer;text-decoration:none}
+.btn:hover{background:#2b3340}
+.btn.line{background:transparent;color:var(--ink)}
+.btn.line:hover{background:#ecedef}
+.result{border-top:3px solid var(--ink);padding-top:16px}
+.result .big{font-size:clamp(28px,4.4vw,40px);font-weight:800;letter-spacing:-.03em;line-height:1.1}
+.result .big em{font-style:normal;color:var(--alert)}
+.result p{margin-top:12px;color:var(--muted)}
+.upload-box{background:#fff;border:2px dashed var(--soft);padding:40px 30px;text-align:center;border-radius:10px;margin-top:40px}
+.actions{display:flex;gap:14px;flex-wrap:wrap}
+
+@media (max-width:700px){
+  .page{padding:20px 18px 80px}
+  .answer{padding-top:44px}
+  .sim{grid-template-columns:1fr;gap:28px}
+  .rows li{grid-template-columns:1fr}
+  .steps li{font-size:13px;padding:9px 2px}
+  .reco{padding:22px 20px}
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="bar">
+    <div class="brand">FlowPilot</div>
+    {% if filename %}
+    <div class="file"><b>{{ filename }}</b> {% if process_name %}({{ process_name }}){% endif %}<a href="/" class="link">Quitar</a></div>
+    {% endif %}
+    <button class="link" type="button" onclick="toggleHistorySection()" style="margin-left:auto; font-weight:600; color:var(--ink);">📜 Ver Histórico & Tendencias</button>
+  </header>
+
+  <!-- SECCIÓN DE HISTÓRICO Y TENDENCIAS (PANEL FLOTANTE/DESPLEGABLE) -->
+    <section id="historySection" style="display:none; background:#fff; border:1px solid var(--line); border-radius:10px; padding:24px; margin-top:20px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
+        <h2>📊 Evolución Histórica de Procesos</h2>
+        <button class="link" type="button" onclick="toggleHistorySection()">✕ Cerrar</button>
+      </div>
+      <p class="sub" style="margin-bottom:20px;">Evolución de los tiempos de demora promedio registrados en la base de datos (SQLite).</p>
+
+      <!-- Gráfico de Tendencias -->
+      <div style="max-height: 280px; margin-bottom: 28px;">
+        <canvas id="trendChart"></canvas>
+      </div>
+
+      <!-- Tabla de ejecuciones pasadas -->
+      <h3 style="font-size:16px; margin-bottom:12px;">Historial de Análisis Guardados</h3>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; font-size:14px; text-align:left;">
+          <thead>
+            <tr style="border-bottom:2px solid var(--line); color:var(--muted);">
+              <th style="padding:8px;">ID</th>
+              <th style="padding:8px;">Fecha</th>
+              <th style="padding:8px;">Proceso</th>
+              <th style="padding:8px;">Archivo</th>
+              <th style="padding:8px;">Cuello Botella</th>
+              <th style="padding:8px;">Demora (Días)</th>
+            </tr>
+          </thead>
+          <tbody id="historyTableBody">
+            <!-- Carga dinámica vía JS -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+    
+  {% if not metrics %}
+  <!-- FORMULARIO DE CARGA UNIVERSAL DE ARCHIVO -->
+  <div class="upload-box">
+    <h2>Analiza cualquier proceso en segundos</h2>
+    <p class="sub" style="margin: 10px auto 20px;">
+      Sube un archivo CSV exportado desde tu ERP, CRM, Excel o sistema de tickets.
+    </p>
+
+    <!-- Guía clara de columnas requeridas -->
+    <div style="background: #ffffff; border: 1px solid var(--line); border-radius: 8px; padding: 20px; max-width: 540px; margin: 0 auto 28px; text-align: left;">
+      <p style="font-size: 14px; font-weight: 700; color: var(--ink); margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.05em;">
+        📌 Requisito mínimo (Solo 3 columnas):
+      </p>
+      <ul style="list-style: none; font-size: 15px; color: var(--muted); line-height: 1.8;">
+        <li>🔹 <b>Identificador del caso:</b> N.º ticket, expediente, pedido, cliente o factura (<code>case_id</code>).</li>
+        <li>🔹 <b>Etapa / Tarea:</b> Nombre del paso ejecutado (<code>activity</code>).</li>
+        <li>🔹 <b>Fecha y Hora:</b> Momento exacto del evento (<code>timestamp</code>).</li>
+      </ul>
+      <p style="font-size: 13px; color: var(--muted); margin-top: 12px; border-top: 1px dashed var(--line); padding-top: 10px;">
+        💡 <i>Cualquier otra columna adicional (departamento, importe, prioridad) se usará automáticamente para analizar segmentos.</i>
+      </p>
+    </div>
+
+    <!-- Formulario de envío -->
+    <form action="/analyze-ui" method="post" enctype="multipart/form-data">
+      <div style="margin-bottom: 20px;">
+        <label for="process_name" style="font-size: 15px; color: var(--muted); margin-right: 10px;">Tipo de proceso:</label>
+        <select id="process_name" name="process_name">
+          <option value="Proceso Operativo General">General</option>
+          <option value="Cuentas por Pagar">Facturas y Pagos</option>
+          <option value="Soporte y Mesa de Ayuda">Tickets de TI / Soporte</option>
+          <option value="Recursos Humanos">Selección / Onboarding</option>
+          <option value="Logística y Envíos">Pedidos y Envíos</option>
+        </select>
+      </div>
+
+      <input type="file" name="file" accept=".csv" required style="margin-bottom: 20px;"><br>
+      <button class="btn" type="submit">Analizar Proceso 🚀</button>
+    </form>
+  </div>
+  {% else %}
+
+  <!-- 1. LA RESPUESTA PRINCIPAL -->
+  <div class="answer">
+    <h1>El proceso se frena en {{ metrics.main_bottleneck }}.</h1>
+    <p class="lead">Cada caso espera allí en promedio {{ metrics.avg_bottleneck_days }} días.</p>
+    <p class="meta">Basado en {{ metrics.total_events }} eventos analizados.</p>
+  </div>
+  
+  <!-- MAPA VISUAL DEL FLUJO (SANKEY) -->
+<section>
+  <h2>Mapa del Proceso y Flujo de Casos</h2>
+  <p class="sub">Visualización de las transiciones entre etapas y el volumen de casos.</p>
+  <div id="sankeyChart" style="width:100%; height:350px; background:#fff; border:1px solid var(--line); border-radius:10px;"></div>
+</section>
+
+  <!-- BANNER DE COMPARATIVA HISTÓRICA DE RESULTADOS -->
+  {% if comparison %}
+  <div style="background: #eef9f1; border: 1px solid #c2e9cb; border-radius: 8px; padding: 20px; margin-top: 25px;">
+    <h3 style="color: #1e7e34; font-size: 18px; font-weight: 700; margin-bottom: 6px;">📈 Comparativa con el Análisis Anterior ({{ comparison.prev_date }})</h3>
+    <p style="color: #2b3340; font-size: 16px;">
+      La demora en <b>{{ metrics.main_bottleneck }}</b> cambió de
+      <b>{{ comparison.prev_days }} días</b> a <b>{{ metrics.avg_bottleneck_days }} días</b>
+      {% if comparison.days_saved > 0 %}
+        <span style="color: #1e7e34; font-weight: 700;">(−{{ comparison.pct_improvement }}% de tiempo de espera, ahorrando {{ comparison.days_saved }} días por proceso)</span>.
+      {% else %}
+        <span>(+{{ comparison.pct_improvement * -1 }}% de tiempo).</span>
+      {% endif %}
+    </p>
+  </div>
+  {% endif %}
+
+  <!-- 2. DÓNDE SE PIERDE EL TIEMPO -->
+  <section>
+    <h2>¿Dónde se pierde el tiempo?</h2>
+    <p class="sub">Recorrido de cada etapa y horas medias estimadas.</p>
+    <ol class="steps">
+      {% for b in metrics.bottlenecks_summary[::-1] %}
+        <li class="{% if b.activity == metrics.main_bottleneck %}problem{% endif %}">{{ b.activity }}</li>
+      {% endfor %}
+    </ol>
+    <ul class="rows">
+      {% for b in metrics.bottlenecks_summary %}
+      <li class="{% if b.activity == metrics.main_bottleneck %}problem{% endif %}">
+        <span class="name">{{ b.activity }}</span>
+        <span class="track">
+          <span class="fill" style="width: {{ (b.avg_hours / metrics.bottlenecks_summary[0].avg_hours * 100) | round }}%;"></span>
+          <span class="val">{{ b.avg_hours | round(1) }} h</span>
+        </span>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <!-- 3. POR QUÉ (IMPACTO POR SEGMENTO/VALOR) -->
+  <section>
+    <h2>¿Por qué? Impacto por segmento.</h2>
+    <p class="sub">Días medios que tarda la etapa crítica según la categoría del caso.</p>
+    <ul class="rows">
+      {% for imp in metrics.high_value_impact %}
+      <li class="{% if loop.last and metrics.high_value_impact|length > 1 %}problem{% endif %}">
+        <span class="name">{{ imp.category }}</span>
+        <span class="track">
+          <span class="fill" style="width: {{ (imp.avg_days / metrics.high_value_impact[-1].avg_days * 100) | round }}%;"></span>
+          <span class="val">{{ imp.avg_days | round(1) }} días</span>
+        </span>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="takeaway">Los casos de mayor valor o complejidad son los que concentran la mayor demora del flujo.</p>
+  </section>
+
+  <!-- 4. QUÉ HACER -->
+  <section>
+    <h2>¿Qué hacer?</h2>
+    <p class="sub">Recomendación del copiloto de IA.</p>
+    <div class="reco">
+      {% if insights.recommendations %}
+      <p class="do">{{ insights.recommendations[0].title }}</p>
+      <p class="why">{{ insights.recommendations[0].justification }}</p>
+      {% endif %}
+      <p class="tools">Se puede automatizar integrando reglas de negocio con Zapier o Make.</p>
+    </div>
+  </section>
+
+  <!-- 5. PROBARLO (SIMULADOR WHAT-IF ADAPTATIVO) -->
+    <section>
+      <h2>Prueba el cambio (Simulador What-If)</h2>
+      <p class="sub">Evalúa el impacto potencial de aplicar una regla de automatización antes de desplegar nada.</p>
+
+      <!-- Explicación adaptativa -->
+      <div style="background: #ffffff; border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; margin-bottom: 24px; font-size: 14px; color: var(--muted); line-height: 1.6;">
+        <p style="font-weight: 700; color: var(--ink); margin-bottom: 6px;">💡 ¿Cómo funciona esta simulación?</p>
+        <ul style="list-style: none; padding-left: 0;">
+          <li style="margin-bottom: 6px;">
+            📌 <b>Umbral de regla:</b> Define el filtro de complejidad o corte. Los casos por debajo o igual a este umbral se procesarán de forma automática.
+          </li>
+          <li>
+            ⚡ <b>Tiempo objetivo:</b> Es la nueva duración estimada por caso tras automatizar esa etapa (ej. 0.10 h = ~6 minutos).
+          </li>
+        </ul>
+      </div>
+
+      <div class="sim">
+        <form id="simForm">
+          <div class="ctl">
+            <div class="row">
+              <label for="th">Umbral de automatización</label>
+              <output id="thVal">1000</output>
+            </div>
+            <input type="range" id="th" min="100" max="5000" step="100" value="1000" oninput="updateThresholdLabel(this.value)">
+            <p id="thHelpText" style="font-size: 12px; color: var(--muted); margin-top: 6px;">
+              <!-- Se llena dinámicamente con JS -->
+            </p>
+          </div>
+
+          <div class="ctl">
+            <div class="row">
+              <label for="tg">Nuevo tiempo por caso (horas)</label>
+            </div>
+            <input type="number" id="tg" value="0.10" step="0.05" min="0" style="width: 100%;">
+            <p style="font-size: 12px; color: var(--muted); margin-top: 6px;">
+              Tiempo al resolverlo una máquina (0.10 h = 6 min).
+            </p>
+          </div>
+
+          <button class="btn" type="button" onclick="runSimulation()">Simular impacto 🚀</button>
+        </form>
+
+        <div class="result" id="simResult">
+          <p class="big">Mueve el umbral y pulsa <em>Simular impacto</em> para calcular el ahorro.</p>
+        </div>
+      </div>
+    </section>
+  <!-- 6. EXPORTAR Y ACTIVAR AUTOMATIZACIÓN -->
+    <section>
+      <h2>Llévatelo o Ejecútalo</h2>
+      <p class="sub">Descarga la documentación o despliega el flujo directamente en n8n / Make / Zapier.</p>
+      
+      <!-- Lanzador por Webhook -->
+      <div style="background:#fff; border:1px solid var(--line); border-radius:10px; padding:20px; margin-bottom:24px;">
+        <h3 style="font-size:16px; margin-bottom:8px;">🚀 Despliegue Directo via Webhook (n8n / Make / Zapier)</h3>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <input type="url" id="webhookUrl" placeholder="https://webhook.site/tu-id-o-n8n" style="flex:1; min-width:260px;">
+          <button class="btn" type="button" onclick="sendWebhook()">Ejecutar Automatización</button>
+        </div>
+        <p id="webhookStatus" style="font-size:14px; margin-top:10px; color:var(--muted);"></p>
+      </div>
+
+      <div class="actions">
+        <a href="/api/v1/export-workflow?stage={{ metrics.main_bottleneck }}" class="btn line" download>Descargar blueprint (JSON)</a>
+        <a href="/download-pdf" class="btn line" download>Descargar informe (PDF)</a>
+      </div>
+    </section>
+
+    <script>
+      async function sendWebhook() {
+        const url = document.getElementById('webhookUrl').value;
+        const statusEl = document.getElementById('webhookStatus');
+        
+        if (!url) {
+          statusEl.innerText = '❌ Por favor ingresa una URL de Webhook válida.';
+          statusEl.style.color = '#e5391f';
+          return;
+        }
+        
+        statusEl.innerText = '⏳ Enviando Blueprint a la plataforma No-Code...';
+        statusEl.style.color = 'var(--muted)';
+        
+        try {
+          const res = await fetch('/api/v1/trigger-webhook', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ webhook_url: url, stage: "{{ metrics.main_bottleneck }}" })
+          });
+          const data = await res.json();
+          
+          if (res.ok) {
+            statusEl.innerText = `✅ ¡Automatización desplegada con éxito! (Respuesta HTTP ${data.http_code})`;
+            statusEl.style.color = '#1e7e34';
+          } else {
+            statusEl.innerText = `❌ Error: ${data.detail}`;
+            statusEl.style.color = '#e5391f';
+          }
+        } catch (err) {
+          statusEl.innerText = '❌ Error al comunicarse con el servidor FastAPI.';
+          statusEl.style.color = '#e5391f';
+        }
+      }
+    </script>
+  {% endif %}
+  
+  <script>
+      {% if metrics and metrics.sankey_data %}
+      const sankeyInfo = {{ metrics.sankey_data | tojson }};
+      const data = [{
+        type: "sankey",
+        orientation: "h",
+        node: {
+          pad: 15,
+          thickness: 20,
+          line: { color: "black", width: 0.5 },
+          label: sankeyInfo.nodes,
+          color: sankeyInfo.nodes.map(n => n === "{{ metrics.main_bottleneck }}" ? "#e5391f" : "#5b6471")
+        },
+        link: {
+          source: sankeyInfo.sources,
+          target: sankeyInfo.targets,
+          value: sankeyInfo.values,
+          color: "rgba(185, 191, 199, 0.4)"
+        }
+      }];
+      const layout = { margin: { l: 20, r: 20, t: 20, b: 20 }, font: { family: "Helvetica Neue, sans-serif" } };
+      Plotly.newPlot('sankeyChart', data, layout);
+      {% endif %}
+    </script>
+  
+  <script>
+      let trendChartInstance = null;
+
+      async function toggleHistorySection() {
+        const sec = document.getElementById('historySection');
+        if (sec.style.display === 'none') {
+          sec.style.display = 'block';
+          await loadHistoryData();
+        } else {
+          sec.style.display = 'none';
+        }
+      }
+
+      async function loadHistoryData() {
+        const res = await fetch('/api/v1/history');
+        const data = await res.json();
+        const history = data.history;
+
+        // 1. Poblar la tabla
+        const tbody = document.getElementById('historyTableBody');
+        tbody.innerHTML = '';
+        
+        if (history.length === 0) {
+          tbody.innerHTML = '<tr><td colspan="6" style="padding:12px; text-align:center; color:var(--muted);">No hay registros históricos aún.</td></tr>';
+          return;
+        }
+
+        history.forEach(item => {
+          const row = `
+            <tr style="border-bottom:1px solid var(--line);">
+              <td style="padding:8px;">#${item.id}</td>
+              <td style="padding:8px;">${item.created_at}</td>
+              <td style="padding:8px;"><b>${item.process_name || 'General'}</b></td>
+              <td style="padding:8px; color:var(--muted);">${item.filename}</td>
+              <td style="padding:8px; color:var(--alert); font-weight:600;">${item.main_bottleneck}</td>
+              <td style="padding:8px; font-weight:700;">${item.avg_bottleneck_days} d</td>
+            </tr>
+          `;
+          tbody.innerHTML += row;
+        });
+
+        // 2. Renderizar el gráfico de líneas (Trend Chart)
+        const labels = history.map(h => `#${h.id} (${h.process_name || 'Gen'})`);
+        const daysData = history.map(h => h.avg_bottleneck_days);
+
+        const ctx = document.getElementById('trendChart').getContext('2d');
+        if (trendChartInstance) {
+          trendChartInstance.destroy();
+        }
+
+        trendChartInstance = new Chart(ctx, {
+          type: 'line',
+          data: {
+            labels: labels,
+            datasets: [{
+              label: 'Tiempo Medio de Demora en Cuello de Botella (Días)',
+              data: daysData,
+              borderColor: '#e5391f',
+              backgroundColor: 'rgba(229, 57, 31, 0.1)',
+              fill: true,
+              tension: 0.3,
+              pointRadius: 5
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            scales: {
+              y: { beginAtZero: true, title: { display: true, text: 'Días' } }
+            }
+          }
+        });
+      }
+    </script>
+
+  <script>
+    async function runSimulation() {
+      const threshold = document.getElementById('th').value;
+      const hours = document.getElementById('tg').value;
+      const resultEl = document.getElementById('simResult');
+      
+      // Indicador visual de carga
+      resultEl.innerHTML = '<p class="big">Calculando simulación...</p>';
+
+      try {
+        const res = await fetch(`/api/v1/simulate?threshold_amount=${threshold}&automated_approval_hours=${hours}`, {
+          method: 'POST'
+        });
+        
+        if (!res.ok) {
+          const errorData = await res.json();
+          resultEl.innerHTML = `<p style="color:var(--alert)">❌ Error: ${errorData.detail || 'No se pudo realizar la simulación.'}</p>`;
+          return;
+        }
+        
+        const data = await res.json();
+        
+        // Renderizado dinámico del resultado del impacto
+        resultEl.innerHTML = `
+          <p class="big">La espera bajaría de ${data.current_avg_total_days} d a <em>${data.simulated_avg_total_days} d</em> (−${data.percentage_improvement}%).</p>
+          <p>Ahorro estimado: <b>${data.time_saved_days} días</b> por proceso.</p>
+        `;
+      } catch (err) {
+        resultEl.innerHTML = '<p style="color:var(--alert)">❌ Error de conexión al simular el impacto.</p>';
+      }
+    }
+  </script>
+  <script>
+    function updateThresholdLabel(val) {
+      document.getElementById('thVal').value = val;
+      document.getElementById('thHelpText').innerHTML = `
+        Se auto-procesarán los casos con valor &le; <b>$${Number(val).toLocaleString()}</b> (o menor complejidad).
+      `;
+    }
+  </script>
+  <script>
+    // Detectar si el proceso actual usa montos monetarios o es genérico/soporte/RRHH
+    const currentProcess = "{{ process_name | default('General') }}";
+    const isFinancial = currentProcess.includes("Cuentas") || currentProcess.includes("Facturas") || currentProcess.includes("Pagos");
+
+    function updateThresholdLabel(val) {
+      document.getElementById('thVal').value = val;
+      const helpEl = document.getElementById('thHelpText');
+      
+      if (isFinancial) {
+        helpEl.innerHTML = `Se auto-procesarán los casos con valor &le; <b>$${Number(val).toLocaleString()}</b>.`;
+      } else {
+        helpEl.innerHTML = `Se auto-procesarán los casos de menor complejidad (corte en <b>${Number(val).toLocaleString()} unidades/puntos</b>).`;
+      }
+    }
+
+    // Inicializar texto al cargar la página
+    document.addEventListener("DOMContentLoaded", () => {
+      updateThresholdLabel(document.getElementById('th').value);
+    });
+  </script>
+  
+</div>
+</body>
+</html>

@@ -1,0 +1,801 @@
+case_id,activity,timestamp,amount,vendor,department,user
+INV-1001,Recepción,2026-01-23 09:43:00,270.4,TechCorp,IT,System_Auto
+INV-1001,Validación,2026-01-23 11:34:48,270.4,TechCorp,IT,Bob
+INV-1001,Aprobación,2026-01-23 14:17:06,270.4,TechCorp,IT,Charlie
+INV-1001,Pago,2026-01-23 18:28:17,270.4,TechCorp,IT,Finance_Auto
+INV-1002,Recepción,2026-02-25 16:26:00,228.95,MarketingPro,HR,System_Auto
+INV-1002,Validación,2026-02-25 18:24:23,228.95,MarketingPro,HR,Alice
+INV-1002,Aprobación,2026-02-26 04:05:27,228.95,MarketingPro,HR,Charlie
+INV-1002,Pago,2026-02-26 13:04:20,228.95,MarketingPro,HR,Finance_Auto
+INV-1003,Recepción,2026-02-05 09:05:00,911.49,CloudServices LLC,Operations,System_Auto
+INV-1003,Validación,2026-02-05 10:28:50,911.49,CloudServices LLC,Operations,Bob
+INV-1003,Aprobación,2026-02-05 18:40:35,911.49,CloudServices LLC,Operations,Charlie
+INV-1003,Pago,2026-02-06 03:58:25,911.49,CloudServices LLC,Operations,Finance_Auto
+INV-1004,Recepción,2026-02-19 12:53:00,6423.77,MarketingPro,IT,System_Auto
+INV-1004,Validación,2026-02-19 15:35:49,6423.77,MarketingPro,IT,Bob
+INV-1004,Aprobación,2026-02-23 23:01:21,6423.77,MarketingPro,IT,Evan
+INV-1004,Pago,2026-02-24 01:43:05,6423.77,MarketingPro,IT,Finance_Auto
+INV-1005,Recepción,2026-03-11 09:24:00,13003.38,OfficeSupplies Inc,Operations,System_Auto
+INV-1005,Validación,2026-03-11 11:29:21,13003.38,OfficeSupplies Inc,Operations,Bob
+INV-1005,Aprobación,2026-03-14 03:06:14,13003.38,OfficeSupplies Inc,Operations,Diana
+INV-1005,Pago,2026-03-14 07:11:56,13003.38,OfficeSupplies Inc,Operations,Finance_Auto
+INV-1006,Recepción,2026-03-02 11:10:00,204.02,CloudServices LLC,IT,System_Auto
+INV-1006,Validación,2026-03-02 12:20:29,204.02,CloudServices LLC,IT,Alice
+INV-1006,Aprobación,2026-03-02 21:18:49,204.02,CloudServices LLC,IT,Charlie
+INV-1006,Pago,2026-03-03 01:36:15,204.02,CloudServices LLC,IT,Finance_Auto
+INV-1007,Recepción,2026-03-14 13:13:00,109.57,TechCorp,Operations,System_Auto
+INV-1007,Validación,2026-03-14 14:42:20,109.57,TechCorp,Operations,Bob
+INV-1007,Aprobación,2026-03-14 18:28:38,109.57,TechCorp,Operations,Charlie
+INV-1007,Pago,2026-03-14 22:56:36,109.57,TechCorp,Operations,Finance_Auto
+INV-1008,Recepción,2026-03-13 14:23:00,576.13,MarketingPro,HR,System_Auto
+INV-1008,Validación,2026-03-13 17:22:37,576.13,MarketingPro,HR,Bob
+INV-1008,Aprobación,2026-03-13 20:38:59,576.13,MarketingPro,HR,Charlie
+INV-1008,Pago,2026-03-14 07:15:39,576.13,MarketingPro,HR,Finance_Auto
+INV-1009,Recepción,2026-01-19 14:24:00,429.94,OfficeSupplies Inc,Finance,System_Auto
+INV-1009,Validación,2026-01-19 16:04:12,429.94,OfficeSupplies Inc,Finance,Bob
+INV-1009,Aprobación,2026-01-20 03:47:32,429.94,OfficeSupplies Inc,Finance,Charlie
+INV-1009,Pago,2026-01-20 12:35:43,429.94,OfficeSupplies Inc,Finance,Finance_Auto
+INV-1010,Recepción,2026-02-05 09:18:00,741.74,TechCorp,HR,System_Auto
+INV-1010,Validación,2026-02-05 10:56:03,741.74,TechCorp,HR,Bob
+INV-1010,Aprobación,2026-02-05 22:39:51,741.74,TechCorp,HR,Charlie
+INV-1010,Pago,2026-02-06 05:44:28,741.74,TechCorp,HR,Finance_Auto
+INV-1011,Recepción,2026-01-27 10:23:00,8205.75,TechCorp,Operations,System_Auto
+INV-1011,Validación,2026-01-27 12:13:54,8205.75,TechCorp,Operations,Alice
+INV-1011,Aprobación,2026-01-31 21:43:49,8205.75,TechCorp,Operations,Diana
+INV-1011,Pago,2026-01-31 23:55:30,8205.75,TechCorp,Operations,Finance_Auto
+INV-1012,Recepción,2026-02-20 09:05:00,266.78,CloudServices LLC,Operations,System_Auto
+INV-1012,Validación,2026-02-20 11:37:24,266.78,CloudServices LLC,Operations,Alice
+INV-1012,Aprobación,2026-02-20 15:15:21,266.78,CloudServices LLC,Operations,Diana
+INV-1012,Pago,2026-02-21 02:43:27,266.78,CloudServices LLC,Operations,Finance_Auto
+INV-1013,Recepción,2026-01-28 16:48:00,595.93,OfficeSupplies Inc,Operations,System_Auto
+INV-1013,Validación,2026-01-28 17:48:10,595.93,OfficeSupplies Inc,Operations,Bob
+INV-1013,Aprobación,2026-01-29 00:01:59,595.93,OfficeSupplies Inc,Operations,Evan
+INV-1013,Pago,2026-01-29 08:31:55,595.93,OfficeSupplies Inc,Operations,Finance_Auto
+INV-1014,Recepción,2026-01-19 13:01:00,273.12,GlobalLogistics,HR,System_Auto
+INV-1014,Validación,2026-01-19 14:05:31,273.12,GlobalLogistics,HR,Alice
+INV-1014,Aprobación,2026-01-19 16:33:39,273.12,GlobalLogistics,HR,Evan
+INV-1014,Pago,2026-01-20 00:52:19,273.12,GlobalLogistics,HR,Finance_Auto
+INV-1015,Recepción,2026-01-19 16:15:00,13062.97,OfficeSupplies Inc,IT,System_Auto
+INV-1015,Validación,2026-01-19 17:57:48,13062.97,OfficeSupplies Inc,IT,Alice
+INV-1015,Aprobación,2026-01-24 15:24:19,13062.97,OfficeSupplies Inc,IT,Evan
+INV-1015,Pago,2026-01-24 23:10:02,13062.97,OfficeSupplies Inc,IT,Finance_Auto
+INV-1016,Recepción,2026-01-21 14:22:00,3827.66,OfficeSupplies Inc,Marketing,System_Auto
+INV-1016,Validación,2026-01-21 16:02:03,3827.66,OfficeSupplies Inc,Marketing,Alice
+INV-1016,Aprobación,2026-01-26 08:40:38,3827.66,OfficeSupplies Inc,Marketing,Evan
+INV-1016,Pago,2026-01-26 11:39:41,3827.66,OfficeSupplies Inc,Marketing,Finance_Auto
+INV-1017,Recepción,2026-01-27 11:34:00,2707.91,GlobalLogistics,Operations,System_Auto
+INV-1017,Validación,2026-01-27 13:07:16,2707.91,GlobalLogistics,Operations,Bob
+INV-1017,Aprobación,2026-01-31 09:32:01,2707.91,GlobalLogistics,Operations,Charlie
+INV-1017,Pago,2026-01-31 15:57:53,2707.91,GlobalLogistics,Operations,Finance_Auto
+INV-1018,Recepción,2026-03-09 08:05:00,949.35,MarketingPro,IT,System_Auto
+INV-1018,Validación,2026-03-09 10:42:18,949.35,MarketingPro,IT,Alice
+INV-1018,Aprobación,2026-03-09 17:00:23,949.35,MarketingPro,IT,Diana
+INV-1018,Pago,2026-03-09 21:08:38,949.35,MarketingPro,IT,Finance_Auto
+INV-1019,Recepción,2026-02-08 12:59:00,51.94,GlobalLogistics,IT,System_Auto
+INV-1019,Validación,2026-02-08 14:37:15,51.94,GlobalLogistics,IT,Bob
+INV-1019,Aprobación,2026-02-08 23:42:29,51.94,GlobalLogistics,IT,Evan
+INV-1019,Pago,2026-02-09 11:39:44,51.94,GlobalLogistics,IT,Finance_Auto
+INV-1020,Recepción,2026-01-18 16:03:00,317.04,MarketingPro,Marketing,System_Auto
+INV-1020,Validación,2026-01-18 16:41:34,317.04,MarketingPro,Marketing,Bob
+INV-1020,Aprobación,2026-01-18 23:55:12,317.04,MarketingPro,Marketing,Evan
+INV-1020,Pago,2026-01-19 03:29:40,317.04,MarketingPro,Marketing,Finance_Auto
+INV-1021,Recepción,2026-01-19 11:25:00,2145.59,MarketingPro,IT,System_Auto
+INV-1021,Validación,2026-01-19 14:08:32,2145.59,MarketingPro,IT,Alice
+INV-1021,Aprobación,2026-01-23 21:43:07,2145.59,MarketingPro,IT,Charlie
+INV-1021,Pago,2026-01-24 05:54:44,2145.59,MarketingPro,IT,Finance_Auto
+INV-1022,Recepción,2026-01-31 11:42:00,334.73,GlobalLogistics,HR,System_Auto
+INV-1022,Validación,2026-01-31 12:47:48,334.73,GlobalLogistics,HR,Bob
+INV-1022,Aprobación,2026-01-31 16:27:11,334.73,GlobalLogistics,HR,Evan
+INV-1022,Pago,2026-01-31 21:27:11,334.73,GlobalLogistics,HR,Finance_Auto
+INV-1023,Recepción,2026-02-20 09:04:00,609.04,CloudServices LLC,IT,System_Auto
+INV-1023,Validación,2026-02-20 10:49:52,609.04,CloudServices LLC,IT,Alice
+INV-1023,Aprobación,2026-02-20 22:11:26,609.04,CloudServices LLC,IT,Charlie
+INV-1023,Pago,2026-02-21 08:59:00,609.04,CloudServices LLC,IT,Finance_Auto
+INV-1024,Recepción,2026-03-01 12:39:00,800.37,CloudServices LLC,Operations,System_Auto
+INV-1024,Validación,2026-03-01 15:10:03,800.37,CloudServices LLC,Operations,Alice
+INV-1024,Aprobación,2026-03-01 23:58:45,800.37,CloudServices LLC,Operations,Evan
+INV-1024,Pago,2026-03-02 04:58:22,800.37,CloudServices LLC,Operations,Finance_Auto
+INV-1025,Recepción,2026-03-03 16:09:00,850.74,TechCorp,Finance,System_Auto
+INV-1025,Validación,2026-03-03 18:09:43,850.74,TechCorp,Finance,Bob
+INV-1025,Aprobación,2026-03-03 22:30:59,850.74,TechCorp,Finance,Evan
+INV-1025,Pago,2026-03-04 09:02:44,850.74,TechCorp,Finance,Finance_Auto
+INV-1026,Recepción,2026-01-18 09:40:00,867.34,MarketingPro,Marketing,System_Auto
+INV-1026,Validación,2026-01-18 10:51:30,867.34,MarketingPro,Marketing,Alice
+INV-1026,Aprobación,2026-01-18 16:27:37,867.34,MarketingPro,Marketing,Charlie
+INV-1026,Pago,2026-01-19 00:49:53,867.34,MarketingPro,Marketing,Finance_Auto
+INV-1027,Recepción,2026-02-11 16:00:00,546.51,CloudServices LLC,Finance,System_Auto
+INV-1027,Validación,2026-02-11 18:51:45,546.51,CloudServices LLC,Finance,Alice
+INV-1027,Aprobación,2026-02-12 02:30:01,546.51,CloudServices LLC,Finance,Diana
+INV-1027,Pago,2026-02-12 10:19:31,546.51,CloudServices LLC,Finance,Finance_Auto
+INV-1028,Recepción,2026-03-13 08:57:00,327.43,OfficeSupplies Inc,Marketing,System_Auto
+INV-1028,Validación,2026-03-13 11:09:18,327.43,OfficeSupplies Inc,Marketing,Alice
+INV-1028,Aprobación,2026-03-13 16:57:01,327.43,OfficeSupplies Inc,Marketing,Evan
+INV-1028,Pago,2026-03-14 03:47:30,327.43,OfficeSupplies Inc,Marketing,Finance_Auto
+INV-1029,Recepción,2026-01-30 10:51:00,883.19,GlobalLogistics,HR,System_Auto
+INV-1029,Validación,2026-01-30 13:33:12,883.19,GlobalLogistics,HR,Alice
+INV-1029,Aprobación,2026-01-30 17:40:31,883.19,GlobalLogistics,HR,Diana
+INV-1029,Pago,2026-01-31 03:29:57,883.19,GlobalLogistics,HR,Finance_Auto
+INV-1030,Recepción,2026-01-21 14:55:00,758.64,GlobalLogistics,Finance,System_Auto
+INV-1030,Validación,2026-01-23 02:12:47,758.64,GlobalLogistics,Finance,Alice
+INV-1030,Aprobación,2026-01-23 12:27:08,758.64,GlobalLogistics,Finance,Diana
+INV-1030,Pago,2026-01-23 17:56:56,758.64,GlobalLogistics,Finance,Finance_Auto
+INV-1031,Recepción,2026-02-05 12:55:00,223.82,OfficeSupplies Inc,Finance,System_Auto
+INV-1031,Validación,2026-02-07 07:28:35,223.82,OfficeSupplies Inc,Finance,Bob
+INV-1031,Aprobación,2026-02-07 16:02:05,223.82,OfficeSupplies Inc,Finance,Diana
+INV-1031,Pago,2026-02-08 00:49:47,223.82,OfficeSupplies Inc,Finance,Finance_Auto
+INV-1032,Recepción,2026-01-31 10:37:00,2791.72,MarketingPro,Operations,System_Auto
+INV-1032,Validación,2026-01-31 11:46:49,2791.72,MarketingPro,Operations,Alice
+INV-1032,Aprobación,2026-02-04 21:03:04,2791.72,MarketingPro,Operations,Diana
+INV-1032,Pago,2026-02-05 06:20:11,2791.72,MarketingPro,Operations,Finance_Auto
+INV-1033,Recepción,2026-02-08 11:16:00,510.28,CloudServices LLC,Marketing,System_Auto
+INV-1033,Validación,2026-02-09 21:43:55,510.28,CloudServices LLC,Marketing,Alice
+INV-1033,Aprobación,2026-02-10 03:37:42,510.28,CloudServices LLC,Marketing,Charlie
+INV-1033,Pago,2026-02-10 15:07:02,510.28,CloudServices LLC,Marketing,Finance_Auto
+INV-1034,Recepción,2026-03-02 12:32:00,813.21,CloudServices LLC,HR,System_Auto
+INV-1034,Validación,2026-03-02 14:03:15,813.21,CloudServices LLC,HR,Bob
+INV-1034,Aprobación,2026-03-02 23:08:51,813.21,CloudServices LLC,HR,Evan
+INV-1034,Pago,2026-03-03 02:25:13,813.21,CloudServices LLC,HR,Finance_Auto
+INV-1035,Recepción,2026-02-23 12:25:00,862.52,GlobalLogistics,Marketing,System_Auto
+INV-1035,Validación,2026-02-23 12:55:03,862.52,GlobalLogistics,Marketing,Bob
+INV-1035,Aprobación,2026-02-23 17:20:07,862.52,GlobalLogistics,Marketing,Evan
+INV-1035,Pago,2026-02-24 01:24:07,862.52,GlobalLogistics,Marketing,Finance_Auto
+INV-1036,Recepción,2026-02-16 15:50:00,658.06,CloudServices LLC,Marketing,System_Auto
+INV-1036,Validación,2026-02-16 18:19:24,658.06,CloudServices LLC,Marketing,Alice
+INV-1036,Aprobación,2026-02-17 03:02:54,658.06,CloudServices LLC,Marketing,Diana
+INV-1036,Pago,2026-02-17 10:12:10,658.06,CloudServices LLC,Marketing,Finance_Auto
+INV-1037,Recepción,2026-01-30 12:14:00,906.8,MarketingPro,Operations,System_Auto
+INV-1037,Validación,2026-01-30 13:06:06,906.8,MarketingPro,Operations,Alice
+INV-1037,Aprobación,2026-01-30 17:51:07,906.8,MarketingPro,Operations,Diana
+INV-1037,Pago,2026-01-31 01:57:53,906.8,MarketingPro,Operations,Finance_Auto
+INV-1038,Recepción,2026-01-27 14:31:00,616.79,TechCorp,Marketing,System_Auto
+INV-1038,Validación,2026-01-27 15:23:08,616.79,TechCorp,Marketing,Alice
+INV-1038,Aprobación,2026-01-28 02:21:18,616.79,TechCorp,Marketing,Charlie
+INV-1038,Pago,2026-01-28 12:08:21,616.79,TechCorp,Marketing,Finance_Auto
+INV-1039,Recepción,2026-02-13 08:35:00,10803.58,OfficeSupplies Inc,Finance,System_Auto
+INV-1039,Validación,2026-02-13 11:12:15,10803.58,OfficeSupplies Inc,Finance,Bob
+INV-1039,Aprobación,2026-02-16 00:00:17,10803.58,OfficeSupplies Inc,Finance,Diana
+INV-1039,Pago,2026-02-16 08:40:49,10803.58,OfficeSupplies Inc,Finance,Finance_Auto
+INV-1040,Recepción,2026-02-12 16:27:00,729.73,MarketingPro,HR,System_Auto
+INV-1040,Validación,2026-02-12 18:19:10,729.73,MarketingPro,HR,Alice
+INV-1040,Aprobación,2026-02-13 03:51:31,729.73,MarketingPro,HR,Diana
+INV-1040,Pago,2026-02-13 10:21:34,729.73,MarketingPro,HR,Finance_Auto
+INV-1041,Recepción,2026-02-24 11:17:00,519.17,OfficeSupplies Inc,Operations,System_Auto
+INV-1041,Validación,2026-02-24 13:34:01,519.17,OfficeSupplies Inc,Operations,Alice
+INV-1041,Aprobación,2026-02-24 18:34:32,519.17,OfficeSupplies Inc,Operations,Diana
+INV-1041,Pago,2026-02-25 05:30:21,519.17,OfficeSupplies Inc,Operations,Finance_Auto
+INV-1042,Recepción,2026-01-24 11:04:00,394.73,TechCorp,Finance,System_Auto
+INV-1042,Validación,2026-01-24 12:23:37,394.73,TechCorp,Finance,Bob
+INV-1042,Aprobación,2026-01-24 18:47:07,394.73,TechCorp,Finance,Charlie
+INV-1042,Pago,2026-01-25 05:06:51,394.73,TechCorp,Finance,Finance_Auto
+INV-1043,Recepción,2026-03-12 14:30:00,1469.54,GlobalLogistics,HR,System_Auto
+INV-1043,Validación,2026-03-13 22:56:31,1469.54,GlobalLogistics,HR,Bob
+INV-1043,Aprobación,2026-03-19 08:52:23,1469.54,GlobalLogistics,HR,Diana
+INV-1043,Pago,2026-03-19 16:15:19,1469.54,GlobalLogistics,HR,Finance_Auto
+INV-1044,Recepción,2026-02-01 14:31:00,7937.57,MarketingPro,HR,System_Auto
+INV-1044,Validación,2026-02-02 22:35:01,7937.57,MarketingPro,HR,Bob
+INV-1044,Aprobación,2026-02-07 20:06:18,7937.57,MarketingPro,HR,Diana
+INV-1044,Pago,2026-02-08 07:18:02,7937.57,MarketingPro,HR,Finance_Auto
+INV-1045,Recepción,2026-02-20 08:05:00,404.62,MarketingPro,HR,System_Auto
+INV-1045,Validación,2026-02-20 08:55:21,404.62,MarketingPro,HR,Bob
+INV-1045,Aprobación,2026-02-20 13:04:01,404.62,MarketingPro,HR,Diana
+INV-1045,Pago,2026-02-20 18:51:29,404.62,MarketingPro,HR,Finance_Auto
+INV-1046,Recepción,2026-02-08 12:48:00,735.11,OfficeSupplies Inc,Marketing,System_Auto
+INV-1046,Validación,2026-02-08 14:21:14,735.11,OfficeSupplies Inc,Marketing,Alice
+INV-1046,Aprobación,2026-02-08 21:16:07,735.11,OfficeSupplies Inc,Marketing,Evan
+INV-1046,Pago,2026-02-09 04:39:46,735.11,OfficeSupplies Inc,Marketing,Finance_Auto
+INV-1047,Recepción,2026-02-25 08:48:00,753.11,CloudServices LLC,Finance,System_Auto
+INV-1047,Validación,2026-02-26 14:44:05,753.11,CloudServices LLC,Finance,Alice
+INV-1047,Aprobación,2026-02-26 23:05:58,753.11,CloudServices LLC,Finance,Charlie
+INV-1047,Pago,2026-02-27 02:21:42,753.11,CloudServices LLC,Finance,Finance_Auto
+INV-1048,Recepción,2026-01-31 13:10:00,7617.47,TechCorp,HR,System_Auto
+INV-1048,Validación,2026-01-31 16:04:33,7617.47,TechCorp,HR,Alice
+INV-1048,Aprobación,2026-02-05 18:44:38,7617.47,TechCorp,HR,Charlie
+INV-1048,Pago,2026-02-06 06:23:28,7617.47,TechCorp,HR,Finance_Auto
+INV-1049,Recepción,2026-02-27 14:25:00,330.76,TechCorp,HR,System_Auto
+INV-1049,Validación,2026-02-27 15:24:44,330.76,TechCorp,HR,Alice
+INV-1049,Aprobación,2026-02-27 18:47:26,330.76,TechCorp,HR,Diana
+INV-1049,Pago,2026-02-28 05:17:37,330.76,TechCorp,HR,Finance_Auto
+INV-1050,Recepción,2026-01-17 13:34:00,559.34,MarketingPro,IT,System_Auto
+INV-1050,Validación,2026-01-17 14:59:35,559.34,MarketingPro,IT,Bob
+INV-1050,Aprobación,2026-01-17 17:30:52,559.34,MarketingPro,IT,Diana
+INV-1050,Pago,2026-01-18 03:44:16,559.34,MarketingPro,IT,Finance_Auto
+INV-1051,Recepción,2026-03-09 15:45:00,9971.07,TechCorp,Marketing,System_Auto
+INV-1051,Validación,2026-03-09 16:41:25,9971.07,TechCorp,Marketing,Bob
+INV-1051,Aprobación,2026-03-14 03:49:04,9971.07,TechCorp,Marketing,Evan
+INV-1051,Pago,2026-03-14 13:33:51,9971.07,TechCorp,Marketing,Finance_Auto
+INV-1052,Recepción,2026-02-04 11:53:00,9376.15,GlobalLogistics,Marketing,System_Auto
+INV-1052,Validación,2026-02-04 13:04:50,9376.15,GlobalLogistics,Marketing,Bob
+INV-1052,Aprobación,2026-02-07 12:29:29,9376.15,GlobalLogistics,Marketing,Diana
+INV-1052,Pago,2026-02-07 20:11:24,9376.15,GlobalLogistics,Marketing,Finance_Auto
+INV-1053,Recepción,2026-01-26 15:13:00,815.86,GlobalLogistics,Operations,System_Auto
+INV-1053,Validación,2026-01-26 16:21:45,815.86,GlobalLogistics,Operations,Bob
+INV-1053,Aprobación,2026-01-27 03:12:49,815.86,GlobalLogistics,Operations,Evan
+INV-1053,Pago,2026-01-27 14:00:52,815.86,GlobalLogistics,Operations,Finance_Auto
+INV-1054,Recepción,2026-01-30 14:31:00,221.95,MarketingPro,IT,System_Auto
+INV-1054,Validación,2026-01-30 15:37:02,221.95,MarketingPro,IT,Bob
+INV-1054,Aprobación,2026-01-31 00:13:05,221.95,MarketingPro,IT,Diana
+INV-1054,Pago,2026-01-31 06:41:59,221.95,MarketingPro,IT,Finance_Auto
+INV-1055,Recepción,2026-01-30 12:42:00,413.96,TechCorp,IT,System_Auto
+INV-1055,Validación,2026-01-30 14:22:59,413.96,TechCorp,IT,Bob
+INV-1055,Aprobación,2026-01-30 20:52:04,413.96,TechCorp,IT,Evan
+INV-1055,Pago,2026-01-31 04:22:18,413.96,TechCorp,IT,Finance_Auto
+INV-1056,Recepción,2026-01-22 11:20:00,276.26,CloudServices LLC,Marketing,System_Auto
+INV-1056,Validación,2026-01-22 13:10:22,276.26,CloudServices LLC,Marketing,Alice
+INV-1056,Aprobación,2026-01-22 17:24:42,276.26,CloudServices LLC,Marketing,Evan
+INV-1056,Pago,2026-01-23 00:15:13,276.26,CloudServices LLC,Marketing,Finance_Auto
+INV-1057,Recepción,2026-03-09 11:18:00,932.46,MarketingPro,HR,System_Auto
+INV-1057,Validación,2026-03-09 12:14:54,932.46,MarketingPro,HR,Alice
+INV-1057,Aprobación,2026-03-09 21:26:44,932.46,MarketingPro,HR,Charlie
+INV-1057,Pago,2026-03-10 02:11:19,932.46,MarketingPro,HR,Finance_Auto
+INV-1058,Recepción,2026-02-24 15:06:00,899.68,TechCorp,HR,System_Auto
+INV-1058,Validación,2026-02-24 17:02:06,899.68,TechCorp,HR,Bob
+INV-1058,Aprobación,2026-02-25 00:01:50,899.68,TechCorp,HR,Diana
+INV-1058,Pago,2026-02-25 03:52:28,899.68,TechCorp,HR,Finance_Auto
+INV-1059,Recepción,2026-03-08 09:25:00,7792.66,TechCorp,Operations,System_Auto
+INV-1059,Validación,2026-03-08 11:21:33,7792.66,TechCorp,Operations,Alice
+INV-1059,Aprobación,2026-03-11 01:55:30,7792.66,TechCorp,Operations,Evan
+INV-1059,Pago,2026-03-11 13:24:58,7792.66,TechCorp,Operations,Finance_Auto
+INV-1060,Recepción,2026-02-22 11:49:00,738.0,TechCorp,Finance,System_Auto
+INV-1060,Validación,2026-02-22 13:26:34,738.0,TechCorp,Finance,Bob
+INV-1060,Aprobación,2026-02-22 18:41:51,738.0,TechCorp,Finance,Evan
+INV-1060,Pago,2026-02-23 06:35:52,738.0,TechCorp,Finance,Finance_Auto
+INV-1061,Recepción,2026-03-03 09:48:00,598.67,CloudServices LLC,HR,System_Auto
+INV-1061,Validación,2026-03-03 10:49:39,598.67,CloudServices LLC,HR,Alice
+INV-1061,Aprobación,2026-03-03 14:44:07,598.67,CloudServices LLC,HR,Charlie
+INV-1061,Pago,2026-03-03 22:15:18,598.67,CloudServices LLC,HR,Finance_Auto
+INV-1062,Recepción,2026-02-14 12:02:00,670.43,OfficeSupplies Inc,IT,System_Auto
+INV-1062,Validación,2026-02-14 14:18:02,670.43,OfficeSupplies Inc,IT,Bob
+INV-1062,Aprobación,2026-02-14 17:23:02,670.43,OfficeSupplies Inc,IT,Charlie
+INV-1062,Pago,2026-02-15 04:37:23,670.43,OfficeSupplies Inc,IT,Finance_Auto
+INV-1063,Recepción,2026-02-25 10:58:00,540.11,MarketingPro,Finance,System_Auto
+INV-1063,Validación,2026-02-25 11:49:20,540.11,MarketingPro,Finance,Alice
+INV-1063,Aprobación,2026-02-25 15:48:54,540.11,MarketingPro,Finance,Diana
+INV-1063,Pago,2026-02-25 23:45:56,540.11,MarketingPro,Finance,Finance_Auto
+INV-1064,Recepción,2026-02-03 14:17:00,471.83,MarketingPro,Operations,System_Auto
+INV-1064,Validación,2026-02-03 16:01:04,471.83,MarketingPro,Operations,Alice
+INV-1064,Aprobación,2026-02-04 00:09:32,471.83,MarketingPro,Operations,Diana
+INV-1064,Pago,2026-02-04 09:30:15,471.83,MarketingPro,Operations,Finance_Auto
+INV-1065,Recepción,2026-02-27 08:48:00,256.03,MarketingPro,Operations,System_Auto
+INV-1065,Validación,2026-02-27 09:58:25,256.03,MarketingPro,Operations,Alice
+INV-1065,Aprobación,2026-02-27 19:41:58,256.03,MarketingPro,Operations,Charlie
+INV-1065,Pago,2026-02-28 02:24:16,256.03,MarketingPro,Operations,Finance_Auto
+INV-1066,Recepción,2026-02-24 15:05:00,576.8,GlobalLogistics,Operations,System_Auto
+INV-1066,Validación,2026-02-24 16:36:15,576.8,GlobalLogistics,Operations,Bob
+INV-1066,Aprobación,2026-02-25 01:26:14,576.8,GlobalLogistics,Operations,Charlie
+INV-1066,Pago,2026-02-25 06:44:07,576.8,GlobalLogistics,Operations,Finance_Auto
+INV-1067,Recepción,2026-03-04 16:02:00,410.41,GlobalLogistics,Operations,System_Auto
+INV-1067,Validación,2026-03-04 17:19:10,410.41,GlobalLogistics,Operations,Bob
+INV-1067,Aprobación,2026-03-04 20:49:56,410.41,GlobalLogistics,Operations,Diana
+INV-1067,Pago,2026-03-05 07:28:53,410.41,GlobalLogistics,Operations,Finance_Auto
+INV-1068,Recepción,2026-02-17 13:39:00,98.78,TechCorp,HR,System_Auto
+INV-1068,Validación,2026-02-17 15:42:48,98.78,TechCorp,HR,Alice
+INV-1068,Aprobación,2026-02-17 20:04:03,98.78,TechCorp,HR,Evan
+INV-1068,Pago,2026-02-17 23:22:40,98.78,TechCorp,HR,Finance_Auto
+INV-1069,Recepción,2026-01-16 11:45:00,7889.02,CloudServices LLC,Marketing,System_Auto
+INV-1069,Validación,2026-01-16 13:37:37,7889.02,CloudServices LLC,Marketing,Bob
+INV-1069,Aprobación,2026-01-18 22:34:30,7889.02,CloudServices LLC,Marketing,Charlie
+INV-1069,Pago,2026-01-19 05:11:22,7889.02,CloudServices LLC,Marketing,Finance_Auto
+INV-1070,Recepción,2026-02-16 12:26:00,694.94,TechCorp,Finance,System_Auto
+INV-1070,Validación,2026-02-16 15:23:02,694.94,TechCorp,Finance,Alice
+INV-1070,Aprobación,2026-02-16 22:10:08,694.94,TechCorp,Finance,Charlie
+INV-1070,Pago,2026-02-17 04:00:17,694.94,TechCorp,Finance,Finance_Auto
+INV-1071,Recepción,2026-01-19 12:49:00,172.86,MarketingPro,HR,System_Auto
+INV-1071,Validación,2026-01-19 14:21:14,172.86,MarketingPro,HR,Bob
+INV-1071,Aprobación,2026-01-20 00:37:52,172.86,MarketingPro,HR,Diana
+INV-1071,Pago,2026-01-20 09:53:30,172.86,MarketingPro,HR,Finance_Auto
+INV-1072,Recepción,2026-01-24 15:34:00,7957.04,MarketingPro,HR,System_Auto
+INV-1072,Validación,2026-01-24 16:53:51,7957.04,MarketingPro,HR,Bob
+INV-1072,Aprobación,2026-01-28 12:36:39,7957.04,MarketingPro,HR,Diana
+INV-1072,Pago,2026-01-28 23:18:24,7957.04,MarketingPro,HR,Finance_Auto
+INV-1073,Recepción,2026-02-10 08:20:00,820.41,OfficeSupplies Inc,HR,System_Auto
+INV-1073,Validación,2026-02-10 10:35:47,820.41,OfficeSupplies Inc,HR,Bob
+INV-1073,Aprobación,2026-02-10 16:42:09,820.41,OfficeSupplies Inc,HR,Evan
+INV-1073,Pago,2026-02-11 02:37:36,820.41,OfficeSupplies Inc,HR,Finance_Auto
+INV-1074,Recepción,2026-02-21 13:55:00,2942.2,OfficeSupplies Inc,Marketing,System_Auto
+INV-1074,Validación,2026-02-21 16:31:45,2942.2,OfficeSupplies Inc,Marketing,Alice
+INV-1074,Aprobación,2026-02-25 19:01:14,2942.2,OfficeSupplies Inc,Marketing,Diana
+INV-1074,Pago,2026-02-25 21:10:26,2942.2,OfficeSupplies Inc,Marketing,Finance_Auto
+INV-1075,Recepción,2026-01-19 15:50:00,14585.4,OfficeSupplies Inc,Marketing,System_Auto
+INV-1075,Validación,2026-01-19 17:10:47,14585.4,OfficeSupplies Inc,Marketing,Bob
+INV-1075,Aprobación,2026-01-24 07:33:50,14585.4,OfficeSupplies Inc,Marketing,Diana
+INV-1075,Pago,2026-01-24 18:05:14,14585.4,OfficeSupplies Inc,Marketing,Finance_Auto
+INV-1076,Recepción,2026-03-12 15:55:00,9849.83,MarketingPro,Marketing,System_Auto
+INV-1076,Validación,2026-03-12 17:57:37,9849.83,MarketingPro,Marketing,Alice
+INV-1076,Aprobación,2026-03-17 06:33:06,9849.83,MarketingPro,Marketing,Diana
+INV-1076,Pago,2026-03-17 18:31:33,9849.83,MarketingPro,Marketing,Finance_Auto
+INV-1077,Recepción,2026-03-01 09:28:00,11693.1,TechCorp,Marketing,System_Auto
+INV-1077,Validación,2026-03-01 10:42:55,11693.1,TechCorp,Marketing,Alice
+INV-1077,Aprobación,2026-03-03 15:07:49,11693.1,TechCorp,Marketing,Charlie
+INV-1077,Pago,2026-03-03 20:03:50,11693.1,TechCorp,Marketing,Finance_Auto
+INV-1078,Recepción,2026-02-20 10:10:00,528.05,CloudServices LLC,Marketing,System_Auto
+INV-1078,Validación,2026-02-20 12:11:25,528.05,CloudServices LLC,Marketing,Bob
+INV-1078,Aprobación,2026-02-20 20:32:22,528.05,CloudServices LLC,Marketing,Charlie
+INV-1078,Pago,2026-02-21 03:30:58,528.05,CloudServices LLC,Marketing,Finance_Auto
+INV-1079,Recepción,2026-02-13 12:42:00,624.11,MarketingPro,Finance,System_Auto
+INV-1079,Validación,2026-02-15 08:00:40,624.11,MarketingPro,Finance,Bob
+INV-1079,Aprobación,2026-02-15 16:54:58,624.11,MarketingPro,Finance,Charlie
+INV-1079,Pago,2026-02-15 19:39:17,624.11,MarketingPro,Finance,Finance_Auto
+INV-1080,Recepción,2026-02-28 12:29:00,915.83,CloudServices LLC,HR,System_Auto
+INV-1080,Validación,2026-02-28 13:28:52,915.83,CloudServices LLC,HR,Bob
+INV-1080,Aprobación,2026-03-01 00:04:24,915.83,CloudServices LLC,HR,Charlie
+INV-1080,Pago,2026-03-01 04:26:43,915.83,CloudServices LLC,HR,Finance_Auto
+INV-1081,Recepción,2026-02-02 08:53:00,943.42,MarketingPro,Operations,System_Auto
+INV-1081,Validación,2026-02-02 10:04:10,943.42,MarketingPro,Operations,Alice
+INV-1081,Aprobación,2026-02-02 21:12:41,943.42,MarketingPro,Operations,Evan
+INV-1081,Pago,2026-02-03 04:10:43,943.42,MarketingPro,Operations,Finance_Auto
+INV-1082,Recepción,2026-02-24 11:39:00,367.09,CloudServices LLC,Finance,System_Auto
+INV-1082,Validación,2026-02-24 14:02:20,367.09,CloudServices LLC,Finance,Alice
+INV-1082,Aprobación,2026-02-24 22:28:12,367.09,CloudServices LLC,Finance,Evan
+INV-1082,Pago,2026-02-25 06:56:00,367.09,CloudServices LLC,Finance,Finance_Auto
+INV-1083,Recepción,2026-01-23 09:58:00,378.38,CloudServices LLC,Marketing,System_Auto
+INV-1083,Validación,2026-01-23 12:20:07,378.38,CloudServices LLC,Marketing,Alice
+INV-1083,Aprobación,2026-01-23 16:39:46,378.38,CloudServices LLC,Marketing,Evan
+INV-1083,Pago,2026-01-24 03:25:39,378.38,CloudServices LLC,Marketing,Finance_Auto
+INV-1084,Recepción,2026-01-25 12:58:00,295.27,CloudServices LLC,HR,System_Auto
+INV-1084,Validación,2026-01-25 14:40:16,295.27,CloudServices LLC,HR,Bob
+INV-1084,Aprobación,2026-01-26 00:14:17,295.27,CloudServices LLC,HR,Diana
+INV-1084,Pago,2026-01-26 10:16:50,295.27,CloudServices LLC,HR,Finance_Auto
+INV-1085,Recepción,2026-03-11 14:54:00,919.85,GlobalLogistics,IT,System_Auto
+INV-1085,Validación,2026-03-11 16:18:51,919.85,GlobalLogistics,IT,Bob
+INV-1085,Aprobación,2026-03-11 18:50:53,919.85,GlobalLogistics,IT,Evan
+INV-1085,Pago,2026-03-11 22:05:02,919.85,GlobalLogistics,IT,Finance_Auto
+INV-1086,Recepción,2026-03-16 13:06:00,790.18,CloudServices LLC,Operations,System_Auto
+INV-1086,Validación,2026-03-16 14:46:43,790.18,CloudServices LLC,Operations,Bob
+INV-1086,Aprobación,2026-03-17 01:57:54,790.18,CloudServices LLC,Operations,Charlie
+INV-1086,Pago,2026-03-17 10:26:30,790.18,CloudServices LLC,Operations,Finance_Auto
+INV-1087,Recepción,2026-01-17 08:19:00,155.01,GlobalLogistics,Operations,System_Auto
+INV-1087,Validación,2026-01-17 09:06:25,155.01,GlobalLogistics,Operations,Alice
+INV-1087,Aprobación,2026-01-17 20:01:28,155.01,GlobalLogistics,Operations,Charlie
+INV-1087,Pago,2026-01-18 01:54:40,155.01,GlobalLogistics,Operations,Finance_Auto
+INV-1088,Recepción,2026-01-24 14:41:00,718.04,CloudServices LLC,HR,System_Auto
+INV-1088,Validación,2026-01-26 02:25:39,718.04,CloudServices LLC,HR,Bob
+INV-1088,Aprobación,2026-01-26 13:50:33,718.04,CloudServices LLC,HR,Diana
+INV-1088,Pago,2026-01-26 16:10:11,718.04,CloudServices LLC,HR,Finance_Auto
+INV-1089,Recepción,2026-03-10 13:06:00,905.5,CloudServices LLC,Finance,System_Auto
+INV-1089,Validación,2026-03-10 14:31:06,905.5,CloudServices LLC,Finance,Bob
+INV-1089,Aprobación,2026-03-10 17:29:58,905.5,CloudServices LLC,Finance,Diana
+INV-1089,Pago,2026-03-10 21:23:51,905.5,CloudServices LLC,Finance,Finance_Auto
+INV-1090,Recepción,2026-02-24 08:03:00,240.9,TechCorp,Marketing,System_Auto
+INV-1090,Validación,2026-02-24 09:09:32,240.9,TechCorp,Marketing,Alice
+INV-1090,Aprobación,2026-02-24 19:06:50,240.9,TechCorp,Marketing,Charlie
+INV-1090,Pago,2026-02-24 21:48:00,240.9,TechCorp,Marketing,Finance_Auto
+INV-1091,Recepción,2026-01-29 13:49:00,781.75,MarketingPro,Finance,System_Auto
+INV-1091,Validación,2026-01-29 16:34:04,781.75,MarketingPro,Finance,Alice
+INV-1091,Aprobación,2026-01-29 21:37:47,781.75,MarketingPro,Finance,Charlie
+INV-1091,Pago,2026-01-30 09:30:18,781.75,MarketingPro,Finance,Finance_Auto
+INV-1092,Recepción,2026-03-11 08:08:00,148.93,MarketingPro,Operations,System_Auto
+INV-1092,Validación,2026-03-13 03:05:34,148.93,MarketingPro,Operations,Alice
+INV-1092,Aprobación,2026-03-13 11:08:45,148.93,MarketingPro,Operations,Charlie
+INV-1092,Pago,2026-03-13 14:53:18,148.93,MarketingPro,Operations,Finance_Auto
+INV-1093,Recepción,2026-03-03 09:30:00,523.48,TechCorp,Finance,System_Auto
+INV-1093,Validación,2026-03-03 10:54:18,523.48,TechCorp,Finance,Alice
+INV-1093,Aprobación,2026-03-03 17:38:39,523.48,TechCorp,Finance,Charlie
+INV-1093,Pago,2026-03-04 05:05:54,523.48,TechCorp,Finance,Finance_Auto
+INV-1094,Recepción,2026-01-16 08:30:00,629.01,TechCorp,HR,System_Auto
+INV-1094,Validación,2026-01-16 10:03:56,629.01,TechCorp,HR,Alice
+INV-1094,Aprobación,2026-01-16 17:10:20,629.01,TechCorp,HR,Diana
+INV-1094,Pago,2026-01-16 19:54:25,629.01,TechCorp,HR,Finance_Auto
+INV-1095,Recepción,2026-02-01 16:45:00,109.11,TechCorp,Operations,System_Auto
+INV-1095,Validación,2026-02-01 19:44:11,109.11,TechCorp,Operations,Bob
+INV-1095,Aprobación,2026-02-02 02:29:32,109.11,TechCorp,Operations,Evan
+INV-1095,Pago,2026-02-02 08:47:39,109.11,TechCorp,Operations,Finance_Auto
+INV-1096,Recepción,2026-02-12 11:26:00,243.52,TechCorp,HR,System_Auto
+INV-1096,Validación,2026-02-12 13:04:01,243.52,TechCorp,HR,Bob
+INV-1096,Aprobación,2026-02-12 22:28:16,243.52,TechCorp,HR,Diana
+INV-1096,Pago,2026-02-13 04:44:20,243.52,TechCorp,HR,Finance_Auto
+INV-1097,Recepción,2026-02-14 09:05:00,10678.13,CloudServices LLC,Operations,System_Auto
+INV-1097,Validación,2026-02-14 09:48:59,10678.13,CloudServices LLC,Operations,Alice
+INV-1097,Aprobación,2026-02-19 09:17:49,10678.13,CloudServices LLC,Operations,Diana
+INV-1097,Pago,2026-02-19 19:24:52,10678.13,CloudServices LLC,Operations,Finance_Auto
+INV-1098,Recepción,2026-02-05 09:26:00,555.43,MarketingPro,IT,System_Auto
+INV-1098,Validación,2026-02-05 11:35:48,555.43,MarketingPro,IT,Bob
+INV-1098,Aprobación,2026-02-05 22:19:49,555.43,MarketingPro,IT,Evan
+INV-1098,Pago,2026-02-06 00:50:41,555.43,MarketingPro,IT,Finance_Auto
+INV-1099,Recepción,2026-02-16 11:09:00,143.24,CloudServices LLC,HR,System_Auto
+INV-1099,Validación,2026-02-16 12:12:38,143.24,CloudServices LLC,HR,Alice
+INV-1099,Aprobación,2026-02-16 17:58:18,143.24,CloudServices LLC,HR,Evan
+INV-1099,Pago,2026-02-16 23:38:50,143.24,CloudServices LLC,HR,Finance_Auto
+INV-1100,Recepción,2026-02-19 16:01:00,436.2,CloudServices LLC,HR,System_Auto
+INV-1100,Validación,2026-02-19 18:09:40,436.2,CloudServices LLC,HR,Bob
+INV-1100,Aprobación,2026-02-19 20:50:21,436.2,CloudServices LLC,HR,Diana
+INV-1100,Pago,2026-02-20 05:51:58,436.2,CloudServices LLC,HR,Finance_Auto
+INV-1101,Recepción,2026-01-24 14:04:00,213.27,CloudServices LLC,Operations,System_Auto
+INV-1101,Validación,2026-01-24 16:08:58,213.27,CloudServices LLC,Operations,Alice
+INV-1101,Aprobación,2026-01-24 19:25:49,213.27,CloudServices LLC,Operations,Evan
+INV-1101,Pago,2026-01-24 23:34:54,213.27,CloudServices LLC,Operations,Finance_Auto
+INV-1102,Recepción,2026-03-02 13:49:00,383.05,GlobalLogistics,Marketing,System_Auto
+INV-1102,Validación,2026-03-02 15:48:26,383.05,GlobalLogistics,Marketing,Alice
+INV-1102,Aprobación,2026-03-02 19:42:02,383.05,GlobalLogistics,Marketing,Evan
+INV-1102,Pago,2026-03-02 22:11:54,383.05,GlobalLogistics,Marketing,Finance_Auto
+INV-1103,Recepción,2026-02-22 15:26:00,431.61,TechCorp,Operations,System_Auto
+INV-1103,Validación,2026-02-22 17:49:14,431.61,TechCorp,Operations,Alice
+INV-1103,Aprobación,2026-02-22 23:32:03,431.61,TechCorp,Operations,Charlie
+INV-1103,Pago,2026-02-23 04:22:00,431.61,TechCorp,Operations,Finance_Auto
+INV-1104,Recepción,2026-01-29 14:38:00,327.58,MarketingPro,Marketing,System_Auto
+INV-1104,Validación,2026-01-30 19:32:22,327.58,MarketingPro,Marketing,Alice
+INV-1104,Aprobación,2026-01-31 05:18:21,327.58,MarketingPro,Marketing,Diana
+INV-1104,Pago,2026-01-31 10:12:01,327.58,MarketingPro,Marketing,Finance_Auto
+INV-1105,Recepción,2026-01-23 14:34:00,437.59,TechCorp,IT,System_Auto
+INV-1105,Validación,2026-01-23 16:19:02,437.59,TechCorp,IT,Bob
+INV-1105,Aprobación,2026-01-23 19:24:33,437.59,TechCorp,IT,Evan
+INV-1105,Pago,2026-01-23 21:49:56,437.59,TechCorp,IT,Finance_Auto
+INV-1106,Recepción,2026-02-20 14:36:00,13097.12,TechCorp,Marketing,System_Auto
+INV-1106,Validación,2026-02-20 16:42:01,13097.12,TechCorp,Marketing,Bob
+INV-1106,Aprobación,2026-02-23 03:45:25,13097.12,TechCorp,Marketing,Charlie
+INV-1106,Pago,2026-02-23 15:25:08,13097.12,TechCorp,Marketing,Finance_Auto
+INV-1107,Recepción,2026-02-07 09:27:00,670.65,OfficeSupplies Inc,HR,System_Auto
+INV-1107,Validación,2026-02-07 10:33:29,670.65,OfficeSupplies Inc,HR,Bob
+INV-1107,Aprobación,2026-02-07 17:59:17,670.65,OfficeSupplies Inc,HR,Diana
+INV-1107,Pago,2026-02-08 04:41:36,670.65,OfficeSupplies Inc,HR,Finance_Auto
+INV-1108,Recepción,2026-02-16 09:33:00,201.32,CloudServices LLC,Finance,System_Auto
+INV-1108,Validación,2026-02-16 12:18:53,201.32,CloudServices LLC,Finance,Bob
+INV-1108,Aprobación,2026-02-16 18:05:07,201.32,CloudServices LLC,Finance,Evan
+INV-1108,Pago,2026-02-17 04:14:08,201.32,CloudServices LLC,Finance,Finance_Auto
+INV-1109,Recepción,2026-02-22 10:48:00,227.54,OfficeSupplies Inc,IT,System_Auto
+INV-1109,Validación,2026-02-22 11:29:18,227.54,OfficeSupplies Inc,IT,Bob
+INV-1109,Aprobación,2026-02-22 18:20:32,227.54,OfficeSupplies Inc,IT,Evan
+INV-1109,Pago,2026-02-23 03:56:27,227.54,OfficeSupplies Inc,IT,Finance_Auto
+INV-1110,Recepción,2026-02-04 13:09:00,937.88,GlobalLogistics,HR,System_Auto
+INV-1110,Validación,2026-02-04 14:49:20,937.88,GlobalLogistics,HR,Bob
+INV-1110,Aprobación,2026-02-05 00:52:01,937.88,GlobalLogistics,HR,Evan
+INV-1110,Pago,2026-02-05 03:25:43,937.88,GlobalLogistics,HR,Finance_Auto
+INV-1111,Recepción,2026-01-18 13:53:00,456.72,MarketingPro,IT,System_Auto
+INV-1111,Validación,2026-01-18 15:59:41,456.72,MarketingPro,IT,Alice
+INV-1111,Aprobación,2026-01-19 00:17:56,456.72,MarketingPro,IT,Evan
+INV-1111,Pago,2026-01-19 06:08:38,456.72,MarketingPro,IT,Finance_Auto
+INV-1112,Recepción,2026-01-17 15:58:00,11397.11,MarketingPro,HR,System_Auto
+INV-1112,Validación,2026-01-17 18:05:46,11397.11,MarketingPro,HR,Bob
+INV-1112,Aprobación,2026-01-22 04:10:36,11397.11,MarketingPro,HR,Evan
+INV-1112,Pago,2026-01-22 07:41:07,11397.11,MarketingPro,HR,Finance_Auto
+INV-1113,Recepción,2026-02-05 09:32:00,859.21,TechCorp,Marketing,System_Auto
+INV-1113,Validación,2026-02-05 10:07:52,859.21,TechCorp,Marketing,Bob
+INV-1113,Aprobación,2026-02-05 22:02:40,859.21,TechCorp,Marketing,Evan
+INV-1113,Pago,2026-02-06 05:16:19,859.21,TechCorp,Marketing,Finance_Auto
+INV-1114,Recepción,2026-02-10 13:43:00,304.6,OfficeSupplies Inc,Operations,System_Auto
+INV-1114,Validación,2026-02-10 16:11:23,304.6,OfficeSupplies Inc,Operations,Bob
+INV-1114,Aprobación,2026-02-10 19:13:20,304.6,OfficeSupplies Inc,Operations,Charlie
+INV-1114,Pago,2026-02-11 02:48:07,304.6,OfficeSupplies Inc,Operations,Finance_Auto
+INV-1115,Recepción,2026-03-14 10:21:00,816.41,GlobalLogistics,Operations,System_Auto
+INV-1115,Validación,2026-03-16 02:16:36,816.41,GlobalLogistics,Operations,Bob
+INV-1115,Aprobación,2026-03-16 07:39:17,816.41,GlobalLogistics,Operations,Evan
+INV-1115,Pago,2026-03-16 16:38:22,816.41,GlobalLogistics,Operations,Finance_Auto
+INV-1116,Recepción,2026-02-03 16:24:00,894.2,GlobalLogistics,Finance,System_Auto
+INV-1116,Validación,2026-02-03 17:43:16,894.2,GlobalLogistics,Finance,Alice
+INV-1116,Aprobación,2026-02-04 02:33:15,894.2,GlobalLogistics,Finance,Evan
+INV-1116,Pago,2026-02-04 14:31:33,894.2,GlobalLogistics,Finance,Finance_Auto
+INV-1117,Recepción,2026-02-07 08:23:00,431.07,MarketingPro,IT,System_Auto
+INV-1117,Validación,2026-02-07 11:15:40,431.07,MarketingPro,IT,Bob
+INV-1117,Aprobación,2026-02-07 22:45:31,431.07,MarketingPro,IT,Diana
+INV-1117,Pago,2026-02-08 02:40:44,431.07,MarketingPro,IT,Finance_Auto
+INV-1118,Recepción,2026-01-21 16:49:00,809.99,OfficeSupplies Inc,Finance,System_Auto
+INV-1118,Validación,2026-01-21 19:09:47,809.99,OfficeSupplies Inc,Finance,Alice
+INV-1118,Aprobación,2026-01-22 03:55:04,809.99,OfficeSupplies Inc,Finance,Evan
+INV-1118,Pago,2026-01-22 07:13:41,809.99,OfficeSupplies Inc,Finance,Finance_Auto
+INV-1119,Recepción,2026-03-05 10:46:00,798.21,GlobalLogistics,Finance,System_Auto
+INV-1119,Validación,2026-03-05 12:17:37,798.21,GlobalLogistics,Finance,Alice
+INV-1119,Aprobación,2026-03-06 00:00:06,798.21,GlobalLogistics,Finance,Evan
+INV-1119,Pago,2026-03-06 04:51:04,798.21,GlobalLogistics,Finance,Finance_Auto
+INV-1120,Recepción,2026-03-07 15:57:00,328.52,GlobalLogistics,Finance,System_Auto
+INV-1120,Validación,2026-03-07 17:22:10,328.52,GlobalLogistics,Finance,Bob
+INV-1120,Aprobación,2026-03-08 00:12:06,328.52,GlobalLogistics,Finance,Diana
+INV-1120,Pago,2026-03-08 09:58:58,328.52,GlobalLogistics,Finance,Finance_Auto
+INV-1121,Recepción,2026-01-27 10:55:00,195.85,MarketingPro,HR,System_Auto
+INV-1121,Validación,2026-01-27 13:01:10,195.85,MarketingPro,HR,Bob
+INV-1121,Aprobación,2026-01-27 20:44:35,195.85,MarketingPro,HR,Charlie
+INV-1121,Pago,2026-01-28 05:51:25,195.85,MarketingPro,HR,Finance_Auto
+INV-1122,Recepción,2026-02-01 15:57:00,736.81,MarketingPro,IT,System_Auto
+INV-1122,Validación,2026-02-01 18:31:39,736.81,MarketingPro,IT,Alice
+INV-1122,Aprobación,2026-02-02 06:00:47,736.81,MarketingPro,IT,Charlie
+INV-1122,Pago,2026-02-02 16:10:48,736.81,MarketingPro,IT,Finance_Auto
+INV-1123,Recepción,2026-02-07 11:24:00,406.81,CloudServices LLC,IT,System_Auto
+INV-1123,Validación,2026-02-07 12:50:14,406.81,CloudServices LLC,IT,Alice
+INV-1123,Aprobación,2026-02-07 18:17:47,406.81,CloudServices LLC,IT,Charlie
+INV-1123,Pago,2026-02-08 04:41:18,406.81,CloudServices LLC,IT,Finance_Auto
+INV-1124,Recepción,2026-03-09 15:44:00,308.19,CloudServices LLC,Finance,System_Auto
+INV-1124,Validación,2026-03-09 18:07:49,308.19,CloudServices LLC,Finance,Bob
+INV-1124,Aprobación,2026-03-10 00:50:13,308.19,CloudServices LLC,Finance,Charlie
+INV-1124,Pago,2026-03-10 11:53:44,308.19,CloudServices LLC,Finance,Finance_Auto
+INV-1125,Recepción,2026-03-16 16:27:00,184.57,TechCorp,Operations,System_Auto
+INV-1125,Validación,2026-03-16 17:40:12,184.57,TechCorp,Operations,Bob
+INV-1125,Aprobación,2026-03-16 21:14:23,184.57,TechCorp,Operations,Charlie
+INV-1125,Pago,2026-03-17 03:26:17,184.57,TechCorp,Operations,Finance_Auto
+INV-1126,Recepción,2026-02-15 16:01:00,803.02,MarketingPro,Marketing,System_Auto
+INV-1126,Validación,2026-02-15 17:57:15,803.02,MarketingPro,Marketing,Alice
+INV-1126,Aprobación,2026-02-15 23:09:01,803.02,MarketingPro,Marketing,Charlie
+INV-1126,Pago,2026-02-16 07:17:54,803.02,MarketingPro,Marketing,Finance_Auto
+INV-1127,Recepción,2026-01-20 16:23:00,647.93,OfficeSupplies Inc,HR,System_Auto
+INV-1127,Validación,2026-01-22 05:00:31,647.93,OfficeSupplies Inc,HR,Alice
+INV-1127,Aprobación,2026-01-22 11:09:25,647.93,OfficeSupplies Inc,HR,Diana
+INV-1127,Pago,2026-01-22 13:35:32,647.93,OfficeSupplies Inc,HR,Finance_Auto
+INV-1128,Recepción,2026-03-06 09:22:00,64.62,GlobalLogistics,Operations,System_Auto
+INV-1128,Validación,2026-03-06 11:30:33,64.62,GlobalLogistics,Operations,Alice
+INV-1128,Aprobación,2026-03-06 21:18:57,64.62,GlobalLogistics,Operations,Evan
+INV-1128,Pago,2026-03-07 06:52:57,64.62,GlobalLogistics,Operations,Finance_Auto
+INV-1129,Recepción,2026-02-25 10:53:00,354.69,OfficeSupplies Inc,IT,System_Auto
+INV-1129,Validación,2026-02-25 12:32:41,354.69,OfficeSupplies Inc,IT,Bob
+INV-1129,Aprobación,2026-02-25 21:00:34,354.69,OfficeSupplies Inc,IT,Charlie
+INV-1129,Pago,2026-02-25 23:38:26,354.69,OfficeSupplies Inc,IT,Finance_Auto
+INV-1130,Recepción,2026-01-27 08:20:00,89.43,GlobalLogistics,IT,System_Auto
+INV-1130,Validación,2026-01-27 10:07:18,89.43,GlobalLogistics,IT,Bob
+INV-1130,Aprobación,2026-01-27 14:57:12,89.43,GlobalLogistics,IT,Evan
+INV-1130,Pago,2026-01-27 18:51:52,89.43,GlobalLogistics,IT,Finance_Auto
+INV-1131,Recepción,2026-01-22 13:27:00,5780.56,CloudServices LLC,IT,System_Auto
+INV-1131,Validación,2026-01-22 15:48:29,5780.56,CloudServices LLC,IT,Bob
+INV-1131,Aprobación,2026-01-26 00:21:20,5780.56,CloudServices LLC,IT,Charlie
+INV-1131,Pago,2026-01-26 07:19:04,5780.56,CloudServices LLC,IT,Finance_Auto
+INV-1132,Recepción,2026-03-07 09:46:00,8366.01,GlobalLogistics,Operations,System_Auto
+INV-1132,Validación,2026-03-07 11:20:35,8366.01,GlobalLogistics,Operations,Alice
+INV-1132,Aprobación,2026-03-11 15:42:31,8366.01,GlobalLogistics,Operations,Diana
+INV-1132,Pago,2026-03-11 18:44:04,8366.01,GlobalLogistics,Operations,Finance_Auto
+INV-1133,Recepción,2026-02-11 10:44:00,592.36,CloudServices LLC,Operations,System_Auto
+INV-1133,Validación,2026-02-11 12:21:04,592.36,CloudServices LLC,Operations,Bob
+INV-1133,Aprobación,2026-02-11 20:39:13,592.36,CloudServices LLC,Operations,Diana
+INV-1133,Pago,2026-02-12 01:23:57,592.36,CloudServices LLC,Operations,Finance_Auto
+INV-1134,Recepción,2026-02-16 10:01:00,415.59,TechCorp,IT,System_Auto
+INV-1134,Validación,2026-02-16 12:02:08,415.59,TechCorp,IT,Bob
+INV-1134,Aprobación,2026-02-16 14:46:10,415.59,TechCorp,IT,Charlie
+INV-1134,Pago,2026-02-16 19:07:46,415.59,TechCorp,IT,Finance_Auto
+INV-1135,Recepción,2026-02-22 10:43:00,560.52,CloudServices LLC,Operations,System_Auto
+INV-1135,Validación,2026-02-22 12:08:38,560.52,CloudServices LLC,Operations,Bob
+INV-1135,Aprobación,2026-02-22 21:52:10,560.52,CloudServices LLC,Operations,Evan
+INV-1135,Pago,2026-02-23 01:14:47,560.52,CloudServices LLC,Operations,Finance_Auto
+INV-1136,Recepción,2026-01-22 08:47:00,300.82,CloudServices LLC,Marketing,System_Auto
+INV-1136,Validación,2026-01-22 10:34:39,300.82,CloudServices LLC,Marketing,Alice
+INV-1136,Aprobación,2026-01-22 15:29:26,300.82,CloudServices LLC,Marketing,Diana
+INV-1136,Pago,2026-01-23 00:31:52,300.82,CloudServices LLC,Marketing,Finance_Auto
+INV-1137,Recepción,2026-02-15 11:07:00,874.83,OfficeSupplies Inc,HR,System_Auto
+INV-1137,Validación,2026-02-15 11:48:06,874.83,OfficeSupplies Inc,HR,Alice
+INV-1137,Aprobación,2026-02-15 22:49:44,874.83,OfficeSupplies Inc,HR,Diana
+INV-1137,Pago,2026-02-16 10:48:06,874.83,OfficeSupplies Inc,HR,Finance_Auto
+INV-1138,Recepción,2026-02-02 12:54:00,545.0,CloudServices LLC,Operations,System_Auto
+INV-1138,Validación,2026-02-02 15:10:26,545.0,CloudServices LLC,Operations,Alice
+INV-1138,Aprobación,2026-02-03 01:11:36,545.0,CloudServices LLC,Operations,Evan
+INV-1138,Pago,2026-02-03 05:26:08,545.0,CloudServices LLC,Operations,Finance_Auto
+INV-1139,Recepción,2026-02-07 16:36:00,494.62,OfficeSupplies Inc,Finance,System_Auto
+INV-1139,Validación,2026-02-07 19:06:32,494.62,OfficeSupplies Inc,Finance,Alice
+INV-1139,Aprobación,2026-02-08 03:23:01,494.62,OfficeSupplies Inc,Finance,Charlie
+INV-1139,Pago,2026-02-08 06:02:28,494.62,OfficeSupplies Inc,Finance,Finance_Auto
+INV-1140,Recepción,2026-03-08 09:08:00,742.25,GlobalLogistics,Marketing,System_Auto
+INV-1140,Validación,2026-03-08 11:14:21,742.25,GlobalLogistics,Marketing,Bob
+INV-1140,Aprobación,2026-03-08 18:06:40,742.25,GlobalLogistics,Marketing,Evan
+INV-1140,Pago,2026-03-08 23:33:22,742.25,GlobalLogistics,Marketing,Finance_Auto
+INV-1141,Recepción,2026-02-11 16:58:00,919.64,MarketingPro,HR,System_Auto
+INV-1141,Validación,2026-02-11 19:32:42,919.64,MarketingPro,HR,Alice
+INV-1141,Aprobación,2026-02-12 00:51:53,919.64,MarketingPro,HR,Charlie
+INV-1141,Pago,2026-02-12 06:05:28,919.64,MarketingPro,HR,Finance_Auto
+INV-1142,Recepción,2026-02-02 09:16:00,8360.79,OfficeSupplies Inc,Operations,System_Auto
+INV-1142,Validación,2026-02-02 12:09:27,8360.79,OfficeSupplies Inc,Operations,Bob
+INV-1142,Aprobación,2026-02-05 00:10:26,8360.79,OfficeSupplies Inc,Operations,Diana
+INV-1142,Pago,2026-02-05 08:19:05,8360.79,OfficeSupplies Inc,Operations,Finance_Auto
+INV-1143,Recepción,2026-02-21 10:10:00,582.63,TechCorp,HR,System_Auto
+INV-1143,Validación,2026-02-21 12:28:05,582.63,TechCorp,HR,Bob
+INV-1143,Aprobación,2026-02-21 22:57:23,582.63,TechCorp,HR,Evan
+INV-1143,Pago,2026-02-22 01:22:06,582.63,TechCorp,HR,Finance_Auto
+INV-1144,Recepción,2026-02-20 12:41:00,627.31,TechCorp,IT,System_Auto
+INV-1144,Validación,2026-02-20 14:36:49,627.31,TechCorp,IT,Alice
+INV-1144,Aprobación,2026-02-20 21:47:41,627.31,TechCorp,IT,Evan
+INV-1144,Pago,2026-02-21 05:15:02,627.31,TechCorp,IT,Finance_Auto
+INV-1145,Recepción,2026-02-09 12:29:00,776.61,CloudServices LLC,Marketing,System_Auto
+INV-1145,Validación,2026-02-10 13:55:16,776.61,CloudServices LLC,Marketing,Bob
+INV-1145,Aprobación,2026-02-10 20:18:40,776.61,CloudServices LLC,Marketing,Diana
+INV-1145,Pago,2026-02-11 00:21:05,776.61,CloudServices LLC,Marketing,Finance_Auto
+INV-1146,Recepción,2026-03-02 13:25:00,696.53,MarketingPro,Finance,System_Auto
+INV-1146,Validación,2026-03-02 14:50:34,696.53,MarketingPro,Finance,Alice
+INV-1146,Aprobación,2026-03-02 20:18:23,696.53,MarketingPro,Finance,Diana
+INV-1146,Pago,2026-03-02 23:31:54,696.53,MarketingPro,Finance,Finance_Auto
+INV-1147,Recepción,2026-03-16 14:55:00,95.54,GlobalLogistics,Finance,System_Auto
+INV-1147,Validación,2026-03-16 16:02:14,95.54,GlobalLogistics,Finance,Alice
+INV-1147,Aprobación,2026-03-17 02:14:48,95.54,GlobalLogistics,Finance,Evan
+INV-1147,Pago,2026-03-17 11:27:28,95.54,GlobalLogistics,Finance,Finance_Auto
+INV-1148,Recepción,2026-02-15 12:31:00,513.25,OfficeSupplies Inc,Finance,System_Auto
+INV-1148,Validación,2026-02-17 11:12:08,513.25,OfficeSupplies Inc,Finance,Bob
+INV-1148,Aprobación,2026-02-17 22:52:56,513.25,OfficeSupplies Inc,Finance,Charlie
+INV-1148,Pago,2026-02-18 06:42:57,513.25,OfficeSupplies Inc,Finance,Finance_Auto
+INV-1149,Recepción,2026-03-09 15:18:00,587.77,TechCorp,IT,System_Auto
+INV-1149,Validación,2026-03-09 17:55:04,587.77,TechCorp,IT,Bob
+INV-1149,Aprobación,2026-03-09 21:36:13,587.77,TechCorp,IT,Diana
+INV-1149,Pago,2026-03-10 06:52:43,587.77,TechCorp,IT,Finance_Auto
+INV-1150,Recepción,2026-02-19 11:23:00,96.04,GlobalLogistics,Operations,System_Auto
+INV-1150,Validación,2026-02-19 12:04:01,96.04,GlobalLogistics,Operations,Bob
+INV-1150,Aprobación,2026-02-19 21:48:19,96.04,GlobalLogistics,Operations,Diana
+INV-1150,Pago,2026-02-20 08:03:30,96.04,GlobalLogistics,Operations,Finance_Auto
+INV-1151,Recepción,2026-02-09 13:50:00,927.57,MarketingPro,HR,System_Auto
+INV-1151,Validación,2026-02-09 15:43:40,927.57,MarketingPro,HR,Bob
+INV-1151,Aprobación,2026-02-10 01:22:32,927.57,MarketingPro,HR,Charlie
+INV-1151,Pago,2026-02-10 09:24:00,927.57,MarketingPro,HR,Finance_Auto
+INV-1152,Recepción,2026-03-01 13:51:00,85.02,GlobalLogistics,HR,System_Auto
+INV-1152,Validación,2026-03-01 15:29:32,85.02,GlobalLogistics,HR,Alice
+INV-1152,Aprobación,2026-03-01 21:02:27,85.02,GlobalLogistics,HR,Evan
+INV-1152,Pago,2026-03-02 02:13:34,85.02,GlobalLogistics,HR,Finance_Auto
+INV-1153,Recepción,2026-02-05 16:53:00,319.31,GlobalLogistics,HR,System_Auto
+INV-1153,Validación,2026-02-05 18:36:28,319.31,GlobalLogistics,HR,Bob
+INV-1153,Aprobación,2026-02-06 01:34:00,319.31,GlobalLogistics,HR,Charlie
+INV-1153,Pago,2026-02-06 07:15:01,319.31,GlobalLogistics,HR,Finance_Auto
+INV-1154,Recepción,2026-03-02 08:38:00,767.08,TechCorp,Marketing,System_Auto
+INV-1154,Validación,2026-03-02 11:33:03,767.08,TechCorp,Marketing,Alice
+INV-1154,Aprobación,2026-03-02 20:52:35,767.08,TechCorp,Marketing,Evan
+INV-1154,Pago,2026-03-03 03:40:51,767.08,TechCorp,Marketing,Finance_Auto
+INV-1155,Recepción,2026-03-08 11:02:00,392.17,MarketingPro,HR,System_Auto
+INV-1155,Validación,2026-03-08 13:17:04,392.17,MarketingPro,HR,Alice
+INV-1155,Aprobación,2026-03-08 15:51:59,392.17,MarketingPro,HR,Diana
+INV-1155,Pago,2026-03-08 22:03:15,392.17,MarketingPro,HR,Finance_Auto
+INV-1156,Recepción,2026-03-14 15:55:00,747.48,GlobalLogistics,Finance,System_Auto
+INV-1156,Validación,2026-03-14 18:14:06,747.48,GlobalLogistics,Finance,Alice
+INV-1156,Aprobación,2026-03-15 01:36:52,747.48,GlobalLogistics,Finance,Evan
+INV-1156,Pago,2026-03-15 06:51:54,747.48,GlobalLogistics,Finance,Finance_Auto
+INV-1157,Recepción,2026-02-13 16:21:00,911.02,GlobalLogistics,HR,System_Auto
+INV-1157,Validación,2026-02-13 18:32:22,911.02,GlobalLogistics,HR,Bob
+INV-1157,Aprobación,2026-02-14 02:47:47,911.02,GlobalLogistics,HR,Charlie
+INV-1157,Pago,2026-02-14 14:22:11,911.02,GlobalLogistics,HR,Finance_Auto
+INV-1158,Recepción,2026-02-03 12:45:00,897.34,CloudServices LLC,HR,System_Auto
+INV-1158,Validación,2026-02-03 15:00:44,897.34,CloudServices LLC,HR,Bob
+INV-1158,Aprobación,2026-02-03 22:01:06,897.34,CloudServices LLC,HR,Evan
+INV-1158,Pago,2026-02-04 09:21:20,897.34,CloudServices LLC,HR,Finance_Auto
+INV-1159,Recepción,2026-02-08 14:52:00,658.96,CloudServices LLC,Operations,System_Auto
+INV-1159,Validación,2026-02-08 17:17:57,658.96,CloudServices LLC,Operations,Alice
+INV-1159,Aprobación,2026-02-08 22:29:15,658.96,CloudServices LLC,Operations,Diana
+INV-1159,Pago,2026-02-09 10:02:26,658.96,CloudServices LLC,Operations,Finance_Auto
+INV-1160,Recepción,2026-03-03 15:13:00,10252.41,TechCorp,Operations,System_Auto
+INV-1160,Validación,2026-03-03 17:03:47,10252.41,TechCorp,Operations,Bob
+INV-1160,Aprobación,2026-03-06 06:14:28,10252.41,TechCorp,Operations,Evan
+INV-1160,Pago,2026-03-06 15:39:00,10252.41,TechCorp,Operations,Finance_Auto
+INV-1161,Recepción,2026-01-29 11:03:00,864.67,OfficeSupplies Inc,Finance,System_Auto
+INV-1161,Validación,2026-01-29 12:22:32,864.67,OfficeSupplies Inc,Finance,Bob
+INV-1161,Aprobación,2026-01-29 15:44:27,864.67,OfficeSupplies Inc,Finance,Charlie
+INV-1161,Pago,2026-01-29 17:47:34,864.67,OfficeSupplies Inc,Finance,Finance_Auto
+INV-1162,Recepción,2026-03-12 15:30:00,891.53,MarketingPro,Finance,System_Auto
+INV-1162,Validación,2026-03-12 17:53:23,891.53,MarketingPro,Finance,Bob
+INV-1162,Aprobación,2026-03-12 23:22:22,891.53,MarketingPro,Finance,Evan
+INV-1162,Pago,2026-03-13 01:57:52,891.53,MarketingPro,Finance,Finance_Auto
+INV-1163,Recepción,2026-03-10 08:58:00,714.82,TechCorp,HR,System_Auto
+INV-1163,Validación,2026-03-10 10:30:40,714.82,TechCorp,HR,Alice
+INV-1163,Aprobación,2026-03-10 21:52:37,714.82,TechCorp,HR,Charlie
+INV-1163,Pago,2026-03-11 09:50:55,714.82,TechCorp,HR,Finance_Auto
+INV-1164,Recepción,2026-03-11 12:56:00,724.1,GlobalLogistics,Marketing,System_Auto
+INV-1164,Validación,2026-03-12 20:05:41,724.1,GlobalLogistics,Marketing,Alice
+INV-1164,Aprobación,2026-03-13 07:24:28,724.1,GlobalLogistics,Marketing,Diana
+INV-1164,Pago,2026-03-13 12:15:12,724.1,GlobalLogistics,Marketing,Finance_Auto
+INV-1165,Recepción,2026-03-10 16:29:00,894.7,MarketingPro,HR,System_Auto
+INV-1165,Validación,2026-03-10 19:00:19,894.7,MarketingPro,HR,Bob
+INV-1165,Aprobación,2026-03-10 22:57:55,894.7,MarketingPro,HR,Diana
+INV-1165,Pago,2026-03-11 07:26:53,894.7,MarketingPro,HR,Finance_Auto
+INV-1166,Recepción,2026-02-20 11:11:00,761.69,OfficeSupplies Inc,IT,System_Auto
+INV-1166,Validación,2026-02-20 13:16:48,761.69,OfficeSupplies Inc,IT,Bob
+INV-1166,Aprobación,2026-02-20 23:37:09,761.69,OfficeSupplies Inc,IT,Evan
+INV-1166,Pago,2026-02-21 04:53:54,761.69,OfficeSupplies Inc,IT,Finance_Auto
+INV-1167,Recepción,2026-02-04 11:00:00,176.55,GlobalLogistics,IT,System_Auto
+INV-1167,Validación,2026-02-04 12:05:19,176.55,GlobalLogistics,IT,Bob
+INV-1167,Aprobación,2026-02-04 23:38:51,176.55,GlobalLogistics,IT,Diana
+INV-1167,Pago,2026-02-05 07:28:19,176.55,GlobalLogistics,IT,Finance_Auto
+INV-1168,Recepción,2026-01-30 08:42:00,373.6,MarketingPro,IT,System_Auto
+INV-1168,Validación,2026-01-30 09:58:01,373.6,MarketingPro,IT,Bob
+INV-1168,Aprobación,2026-01-30 18:57:11,373.6,MarketingPro,IT,Evan
+INV-1168,Pago,2026-01-31 04:39:06,373.6,MarketingPro,IT,Finance_Auto
+INV-1169,Recepción,2026-01-23 15:09:00,248.76,TechCorp,Operations,System_Auto
+INV-1169,Validación,2026-01-23 18:07:19,248.76,TechCorp,Operations,Bob
+INV-1169,Aprobación,2026-01-24 00:30:51,248.76,TechCorp,Operations,Evan
+INV-1169,Pago,2026-01-24 11:38:31,248.76,TechCorp,Operations,Finance_Auto
+INV-1170,Recepción,2026-02-22 09:33:00,662.31,MarketingPro,Finance,System_Auto
+INV-1170,Validación,2026-02-22 11:48:33,662.31,MarketingPro,Finance,Alice
+INV-1170,Aprobación,2026-02-22 23:00:53,662.31,MarketingPro,Finance,Charlie
+INV-1170,Pago,2026-02-23 01:37:57,662.31,MarketingPro,Finance,Finance_Auto
+INV-1171,Recepción,2026-01-25 13:54:00,532.99,MarketingPro,HR,System_Auto
+INV-1171,Validación,2026-01-25 14:41:26,532.99,MarketingPro,HR,Alice
+INV-1171,Aprobación,2026-01-25 23:58:22,532.99,MarketingPro,HR,Diana
+INV-1171,Pago,2026-01-26 02:52:56,532.99,MarketingPro,HR,Finance_Auto
+INV-1172,Recepción,2026-02-16 14:29:00,7457.37,MarketingPro,Marketing,System_Auto
+INV-1172,Validación,2026-02-16 16:22:49,7457.37,MarketingPro,Marketing,Bob
+INV-1172,Aprobación,2026-02-21 13:48:54,7457.37,MarketingPro,Marketing,Diana
+INV-1172,Pago,2026-02-21 18:21:35,7457.37,MarketingPro,Marketing,Finance_Auto
+INV-1173,Recepción,2026-02-06 09:34:00,90.76,TechCorp,Finance,System_Auto
+INV-1173,Validación,2026-02-06 12:24:11,90.76,TechCorp,Finance,Alice
+INV-1173,Aprobación,2026-02-07 00:16:12,90.76,TechCorp,Finance,Diana
+INV-1173,Pago,2026-02-07 02:35:14,90.76,TechCorp,Finance,Finance_Auto
+INV-1174,Recepción,2026-03-02 14:23:00,739.24,GlobalLogistics,Finance,System_Auto
+INV-1174,Validación,2026-03-02 15:50:22,739.24,GlobalLogistics,Finance,Bob
+INV-1174,Aprobación,2026-03-02 21:50:44,739.24,GlobalLogistics,Finance,Evan
+INV-1174,Pago,2026-03-03 09:29:13,739.24,GlobalLogistics,Finance,Finance_Auto
+INV-1175,Recepción,2026-01-26 16:25:00,362.99,MarketingPro,Finance,System_Auto
+INV-1175,Validación,2026-01-26 18:44:10,362.99,MarketingPro,Finance,Alice
+INV-1175,Aprobación,2026-01-27 05:09:02,362.99,MarketingPro,Finance,Charlie
+INV-1175,Pago,2026-01-27 16:56:07,362.99,MarketingPro,Finance,Finance_Auto
+INV-1176,Recepción,2026-01-29 11:29:00,391.35,GlobalLogistics,HR,System_Auto
+INV-1176,Validación,2026-01-29 12:40:20,391.35,GlobalLogistics,HR,Alice
+INV-1176,Aprobación,2026-01-29 15:22:54,391.35,GlobalLogistics,HR,Evan
+INV-1176,Pago,2026-01-29 21:34:26,391.35,GlobalLogistics,HR,Finance_Auto
+INV-1177,Recepción,2026-01-17 15:38:00,140.81,TechCorp,Finance,System_Auto
+INV-1177,Validación,2026-01-17 18:18:49,140.81,TechCorp,Finance,Alice
+INV-1177,Aprobación,2026-01-18 03:49:23,140.81,TechCorp,Finance,Diana
+INV-1177,Pago,2026-01-18 10:12:45,140.81,TechCorp,Finance,Finance_Auto
+INV-1178,Recepción,2026-01-23 16:18:00,748.46,MarketingPro,Finance,System_Auto
+INV-1178,Validación,2026-01-23 19:05:27,748.46,MarketingPro,Finance,Bob
+INV-1178,Aprobación,2026-01-24 03:02:05,748.46,MarketingPro,Finance,Evan
+INV-1178,Pago,2026-01-24 13:13:06,748.46,MarketingPro,Finance,Finance_Auto
+INV-1179,Recepción,2026-02-17 11:26:00,14802.6,OfficeSupplies Inc,Operations,System_Auto
+INV-1179,Validación,2026-02-17 12:05:08,14802.6,OfficeSupplies Inc,Operations,Alice
+INV-1179,Aprobación,2026-02-22 00:10:51,14802.6,OfficeSupplies Inc,Operations,Diana
+INV-1179,Pago,2026-02-22 07:44:22,14802.6,OfficeSupplies Inc,Operations,Finance_Auto
+INV-1180,Recepción,2026-03-06 16:20:00,10464.53,TechCorp,Operations,System_Auto
+INV-1180,Validación,2026-03-06 17:51:14,10464.53,TechCorp,Operations,Bob
+INV-1180,Aprobación,2026-03-10 05:59:38,10464.53,TechCorp,Operations,Evan
+INV-1180,Pago,2026-03-10 12:43:45,10464.53,TechCorp,Operations,Finance_Auto
+INV-1181,Recepción,2026-02-13 08:35:00,3192.05,OfficeSupplies Inc,Operations,System_Auto
+INV-1181,Validación,2026-02-13 10:07:28,3192.05,OfficeSupplies Inc,Operations,Alice
+INV-1181,Aprobación,2026-02-16 23:24:46,3192.05,OfficeSupplies Inc,Operations,Diana
+INV-1181,Pago,2026-02-17 03:26:46,3192.05,OfficeSupplies Inc,Operations,Finance_Auto
+INV-1182,Recepción,2026-03-02 11:03:00,2476.0,TechCorp,Marketing,System_Auto
+INV-1182,Validación,2026-03-02 13:14:03,2476.0,TechCorp,Marketing,Alice
+INV-1182,Aprobación,2026-03-08 01:06:06,2476.0,TechCorp,Marketing,Charlie
+INV-1182,Pago,2026-03-08 11:08:53,2476.0,TechCorp,Marketing,Finance_Auto
+INV-1183,Recepción,2026-03-14 13:19:00,238.0,MarketingPro,HR,System_Auto
+INV-1183,Validación,2026-03-14 13:51:18,238.0,MarketingPro,HR,Alice
+INV-1183,Aprobación,2026-03-15 01:29:27,238.0,MarketingPro,HR,Charlie
+INV-1183,Pago,2026-03-15 10:57:35,238.0,MarketingPro,HR,Finance_Auto
+INV-1184,Recepción,2026-02-09 11:35:00,683.39,GlobalLogistics,Finance,System_Auto
+INV-1184,Validación,2026-02-09 12:47:27,683.39,GlobalLogistics,Finance,Bob
+INV-1184,Aprobación,2026-02-09 20:18:50,683.39,GlobalLogistics,Finance,Diana
+INV-1184,Pago,2026-02-10 01:23:53,683.39,GlobalLogistics,Finance,Finance_Auto
+INV-1185,Recepción,2026-03-07 15:48:00,7630.86,CloudServices LLC,HR,System_Auto
+INV-1185,Validación,2026-03-07 18:35:08,7630.86,CloudServices LLC,HR,Bob
+INV-1185,Aprobación,2026-03-11 00:37:34,7630.86,CloudServices LLC,HR,Charlie
+INV-1185,Pago,2026-03-11 08:15:05,7630.86,CloudServices LLC,HR,Finance_Auto
+INV-1186,Recepción,2026-02-21 14:18:00,547.98,OfficeSupplies Inc,Finance,System_Auto
+INV-1186,Validación,2026-02-21 15:37:28,547.98,OfficeSupplies Inc,Finance,Bob
+INV-1186,Aprobación,2026-02-21 23:29:40,547.98,OfficeSupplies Inc,Finance,Charlie
+INV-1186,Pago,2026-02-22 06:29:15,547.98,OfficeSupplies Inc,Finance,Finance_Auto
+INV-1187,Recepción,2026-03-02 15:29:00,489.76,CloudServices LLC,Operations,System_Auto
+INV-1187,Validación,2026-03-02 17:58:14,489.76,CloudServices LLC,Operations,Alice
+INV-1187,Aprobación,2026-03-02 21:42:51,489.76,CloudServices LLC,Operations,Evan
+INV-1187,Pago,2026-03-03 04:35:51,489.76,CloudServices LLC,Operations,Finance_Auto
+INV-1188,Recepción,2026-01-19 08:48:00,805.16,MarketingPro,IT,System_Auto
+INV-1188,Validación,2026-01-20 12:05:59,805.16,MarketingPro,IT,Alice
+INV-1188,Aprobación,2026-01-20 15:09:08,805.16,MarketingPro,IT,Charlie
+INV-1188,Pago,2026-01-20 17:14:37,805.16,MarketingPro,IT,Finance_Auto
+INV-1189,Recepción,2026-02-26 15:42:00,606.05,MarketingPro,Marketing,System_Auto
+INV-1189,Validación,2026-02-26 16:12:59,606.05,MarketingPro,Marketing,Bob
+INV-1189,Aprobación,2026-02-26 18:43:49,606.05,MarketingPro,Marketing,Evan
+INV-1189,Pago,2026-02-27 03:57:08,606.05,MarketingPro,Marketing,Finance_Auto
+INV-1190,Recepción,2026-02-27 14:51:00,781.84,MarketingPro,Operations,System_Auto
+INV-1190,Validación,2026-02-27 15:47:53,781.84,MarketingPro,Operations,Alice
+INV-1190,Aprobación,2026-02-27 23:13:56,781.84,MarketingPro,Operations,Charlie
+INV-1190,Pago,2026-02-28 03:09:05,781.84,MarketingPro,Operations,Finance_Auto
+INV-1191,Recepción,2026-02-09 09:23:00,4889.08,MarketingPro,Operations,System_Auto
+INV-1191,Validación,2026-02-09 11:01:50,4889.08,MarketingPro,Operations,Alice
+INV-1191,Aprobación,2026-02-15 10:05:35,4889.08,MarketingPro,Operations,Charlie
+INV-1191,Pago,2026-02-15 15:05:34,4889.08,MarketingPro,Operations,Finance_Auto
+INV-1192,Recepción,2026-02-19 15:03:00,391.34,TechCorp,IT,System_Auto
+INV-1192,Validación,2026-02-19 17:18:25,391.34,TechCorp,IT,Alice
+INV-1192,Aprobación,2026-02-20 00:30:20,391.34,TechCorp,IT,Diana
+INV-1192,Pago,2026-02-20 08:57:17,391.34,TechCorp,IT,Finance_Auto
+INV-1193,Recepción,2026-03-13 16:58:00,14638.99,CloudServices LLC,HR,System_Auto
+INV-1193,Validación,2026-03-14 22:02:26,14638.99,CloudServices LLC,HR,Bob
+INV-1193,Aprobación,2026-03-18 00:03:56,14638.99,CloudServices LLC,HR,Charlie
+INV-1193,Pago,2026-03-18 08:54:36,14638.99,CloudServices LLC,HR,Finance_Auto
+INV-1194,Recepción,2026-03-15 13:01:00,79.61,CloudServices LLC,HR,System_Auto
+INV-1194,Validación,2026-03-15 14:59:03,79.61,CloudServices LLC,HR,Bob
+INV-1194,Aprobación,2026-03-16 02:18:05,79.61,CloudServices LLC,HR,Diana
+INV-1194,Pago,2026-03-16 05:55:33,79.61,CloudServices LLC,HR,Finance_Auto
+INV-1195,Recepción,2026-03-13 16:21:00,6570.36,OfficeSupplies Inc,HR,System_Auto
+INV-1195,Validación,2026-03-13 18:41:57,6570.36,OfficeSupplies Inc,HR,Alice
+INV-1195,Aprobación,2026-03-17 18:46:31,6570.36,OfficeSupplies Inc,HR,Diana
+INV-1195,Pago,2026-03-17 21:18:44,6570.36,OfficeSupplies Inc,HR,Finance_Auto
+INV-1196,Recepción,2026-03-05 14:49:00,5900.18,GlobalLogistics,Finance,System_Auto
+INV-1196,Validación,2026-03-05 16:54:07,5900.18,GlobalLogistics,Finance,Bob
+INV-1196,Aprobación,2026-03-09 15:59:59,5900.18,GlobalLogistics,Finance,Diana
+INV-1196,Pago,2026-03-09 23:31:49,5900.18,GlobalLogistics,Finance,Finance_Auto
+INV-1197,Recepción,2026-02-08 09:49:00,577.29,GlobalLogistics,Marketing,System_Auto
+INV-1197,Validación,2026-02-08 12:18:42,577.29,GlobalLogistics,Marketing,Alice
+INV-1197,Aprobación,2026-02-08 15:29:57,577.29,GlobalLogistics,Marketing,Charlie
+INV-1197,Pago,2026-02-08 21:17:57,577.29,GlobalLogistics,Marketing,Finance_Auto
+INV-1198,Recepción,2026-01-15 12:28:00,145.9,OfficeSupplies Inc,Marketing,System_Auto
+INV-1198,Validación,2026-01-15 13:38:27,145.9,OfficeSupplies Inc,Marketing,Alice
+INV-1198,Aprobación,2026-01-15 16:52:44,145.9,OfficeSupplies Inc,Marketing,Diana
+INV-1198,Pago,2026-01-15 23:22:03,145.9,OfficeSupplies Inc,Marketing,Finance_Auto
+INV-1199,Recepción,2026-02-06 16:05:00,73.64,MarketingPro,HR,System_Auto
+INV-1199,Validación,2026-02-06 18:32:39,73.64,MarketingPro,HR,Bob
+INV-1199,Aprobación,2026-02-06 21:03:46,73.64,MarketingPro,HR,Diana
+INV-1199,Pago,2026-02-07 02:56:27,73.64,MarketingPro,HR,Finance_Auto
+INV-1200,Recepción,2026-02-20 16:10:00,14698.79,TechCorp,HR,System_Auto
+INV-1200,Validación,2026-02-20 17:05:25,14698.79,TechCorp,HR,Bob
+INV-1200,Aprobación,2026-02-23 21:59:56,14698.79,TechCorp,HR,Diana
+INV-1200,Pago,2026-02-24 01:27:30,14698.79,TechCorp,HR,Finance_Auto

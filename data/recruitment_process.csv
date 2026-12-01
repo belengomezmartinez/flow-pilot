@@ -1,0 +1,17 @@
+case_id,activity,timestamp,department,seniority
+CAND-301,Recepción CV,2026-10-05 09:00:00,RRHH,Junior
+CAND-301,Filtro Telefónico,2026-10-05 14:00:00,RRHH,Junior
+CAND-301,Entrevista Técnica,2026-10-06 10:00:00,Ingeniería,Junior
+CAND-301,Oferta Enviada,2026-10-06 17:00:00,RRHH,Junior
+CAND-302,Recepción CV,2026-10-05 09:15:00,RRHH,Senior
+CAND-302,Filtro Telefónico,2026-10-05 16:00:00,RRHH,Senior
+CAND-302,Entrevista Técnica,2026-10-12 11:00:00,Ingeniería,Senior
+CAND-302,Oferta Enviada,2026-10-13 10:00:00,RRHH,Senior
+CAND-303,Recepción CV,2026-10-05 10:00:00,RRHH,Mid
+CAND-303,Filtro Telefónico,2026-10-06 09:30:00,RRHH,Mid
+CAND-303,Entrevista Técnica,2026-10-07 15:00:00,Ingeniería,Mid
+CAND-303,Oferta Enviada,2026-10-08 11:00:00,RRHH,Mid
+CAND-304,Recepción CV,2026-10-05 11:30:00,RRHH,Senior
+CAND-304,Filtro Telefónico,2026-10-06 11:00:00,RRHH,Senior
+CAND-304,Entrevista Técnica,2026-10-14 16:30:00,Ingeniería,Senior
+CAND-304,Oferta Enviada,2026-10-15 09:30:00,RRHH,Senior
